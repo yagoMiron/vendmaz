@@ -10,9 +10,9 @@ Não implementar etapas futuras antecipadamente.
 
 ## 2. Status geral
 
-Status inicial:
+Status atual:
 
-Planejamento concluído. Desenvolvimento ainda não iniciado.
+Fase 2 (Design system e estrutura global) concluída, aguardando validação. Próxima etapa: Fase 3.
 
 ## 3. Fase 1 — Inicialização
 
@@ -22,15 +22,15 @@ Preparar a estrutura técnica do projeto.
 
 Tarefas:
 
-- [ ] Criar projeto Next.js.
-- [ ] Configurar TypeScript.
-- [ ] Configurar Tailwind CSS.
-- [ ] Configurar ESLint.
-- [ ] Utilizar pnpm.
-- [ ] Criar estrutura de diretórios.
-- [ ] Criar documentação.
-- [ ] Validar execução local.
-- [ ] Validar build inicial.
+- [x] Criar projeto Next.js.
+- [x] Configurar TypeScript.
+- [x] Configurar Tailwind CSS.
+- [x] Configurar ESLint.
+- [x] Utilizar pnpm.
+- [x] Criar estrutura de diretórios.
+- [x] Criar documentação.
+- [x] Validar execução local.
+- [x] Validar build inicial.
 
 Critério de conclusão:
 
@@ -44,18 +44,28 @@ Implementar a base visual.
 
 Tarefas:
 
-- [ ] Configurar fontes.
-- [ ] Configurar cores globais.
-- [ ] Definir tokens de design.
-- [ ] Configurar layout principal.
-- [ ] Implementar header.
-- [ ] Implementar navegação mobile.
-- [ ] Implementar footer.
-- [ ] Configurar identidade visual global.
+- [x] Configurar fontes.
+- [x] Configurar cores globais.
+- [x] Definir tokens de design.
+- [x] Configurar layout principal.
+- [x] Implementar header.
+- [x] Implementar navegação mobile.
+- [x] Implementar footer.
+- [x] Configurar identidade visual global.
 
 Critério de conclusão:
 
 Layout global consistente e responsivo.
+
+Registro da Fase 2:
+
+- Tokens centralizados em `src/app/globals.css` (`@theme` do Tailwind 4): cores, fontes, escala tipográfica, container de 1200px (`container-site`) e espaçamento de seções (`section-y`).
+- Fontes Barlow Condensed (títulos) e Inter (textos) via `next/font/google`.
+- Contraste: botões laranja e WhatsApp usam texto azul-marinho (ver DESIGN_SYSTEM §8.1).
+- `lucide-react` instalado (aprovado).
+- `src/lib/whatsapp.ts` criado antecipadamente com o número e as mensagens documentadas, porque header e footer já usam links do WhatsApp. As demais tarefas de WhatsApp continuam na Fase 4.
+- `src/app/page.tsx` contém placeholders temporários das seções, só para validar a navegação. Eles serão substituídos na Fase 3.
+- Pendências: link de "Política de privacidade" omitido até haver texto aprovado; redes sociais não confirmadas.
 
 ## 5. Fase 3 — Apresentação comercial
 

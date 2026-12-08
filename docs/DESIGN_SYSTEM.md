@@ -186,9 +186,11 @@ Evitar valores arbitrários e inconsistentes.
 
 Botão primário:
 
-- Fundo laranja.
-- Texto branco.
+- Fundo laranja (`#F36B21`; hover `#E35F17`).
+- Texto azul-marinho (`#101F46`), contraste 5,3:1.
 - Contraste adequado.
+
+Decisão aprovada na Fase 2: texto branco sobre o laranja da marca tem contraste de 3,0:1, abaixo do mínimo WCAG AA (4,5:1) para o tamanho dos botões. Por isso o texto do botão primário é azul-marinho.
 - Cantos moderadamente arredondados.
 - Hover e focus visíveis.
 
@@ -200,8 +202,9 @@ Botão secundário:
 
 Botão WhatsApp:
 
-- Verde característico do WhatsApp.
-- Ícone apropriado.
+- Verde característico do WhatsApp (`#25D366`; hover `#1EBE5A`).
+- Texto azul-marinho (`#101F46`), contraste 8,1:1. Texto branco sobre esse verde teria apenas 2,0:1.
+- Ícone apropriado (glifo oficial do WhatsApp, já que o Lucide não inclui ícones de marcas).
 - Texto objetivo.
 
 Os botões devem ter estados de hover, focus, active e disabled quando aplicável.

@@ -1,0 +1,116 @@
+import { Phone } from "lucide-react";
+import type { ReactNode } from "react";
+import Logo from "@/components/ui/logo";
+import ButtonLink from "@/components/ui/button-link";
+import WhatsAppIcon from "@/components/icons/whatsapp-icon";
+import { company } from "@/data/company";
+import { mainNavigation, quoteCta } from "@/data/navigation";
+import {
+  buildWhatsAppUrl,
+  formatWhatsAppNumber,
+  WHATSAPP_MESSAGES,
+} from "@/lib/whatsapp";
+
+interface FooterContactItem {
+  label: string;
+  value: string;
+  href: string;
+  icon: ReactNode;
+  external?: boolean;
+}
+
+const contactItems: FooterContactItem[] = [
+  {
+    label: "Telefone",
+    value: company.phone.display,
+    href: company.phone.href,
+    icon: <Phone className="size-4.5" aria-hidden="true" />,
+  },
+  {
+    label: "WhatsApp",
+    value: formatWhatsAppNumber(),
+    href: buildWhatsAppUrl(WHATSAPP_MESSAGES.seller),
+    icon: <WhatsAppIcon className="size-4.5" />,
+    external: true,
+  },
+];
+
+const navigationLinks = [...mainNavigation, quoteCta];
+
+const FOOTER_HEADING_CLASSES =
+  "font-display text-xl font-semibold tracking-wide text-white";
+
+const Footer = () => (
+  <footer className="border-t-4 border-brand-orange bg-brand-navy text-white/75">
+    <div className="container-site grid gap-12 py-14 md:grid-cols-2 lg:grid-cols-12 lg:gap-8 lg:py-18">
+      <div className="md:col-span-2 lg:col-span-5">
+        <Logo tone="light" className="h-11" />
+        <p className="mt-6 max-w-sm text-[0.9375rem] leading-relaxed">
+          {company.shortDescription}
+        </p>
+        <ButtonLink
+          href={buildWhatsAppUrl(WHATSAPP_MESSAGES.seller)}
+          variant="whatsapp"
+          external
+          icon={<WhatsAppIcon className="size-5" />}
+          className="mt-8"
+        >
+          Conversar pelo WhatsApp
+        </ButtonLink>
+      </div>
+
+      <nav aria-label="Navegação do rodapé" className="lg:col-span-3">
+        <h2 className={FOOTER_HEADING_CLASSES}>Navegação</h2>
+        <ul className="mt-5 space-y-3">
+          {navigationLinks.map((item) => (
+            <li key={item.href}>
+              <a
+                href={item.href}
+                className="text-[0.9375rem] transition-colors hover:text-brand-orange"
+              >
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <div className="lg:col-span-4">
+        <h2 className={FOOTER_HEADING_CLASSES}>Contato</h2>
+        <ul className="mt-5 space-y-4">
+          {contactItems.map((item) => (
+            <li key={item.label}>
+              <a
+                href={item.href}
+                className="group flex items-center gap-3"
+                {...(item.external
+                  ? { target: "_blank", rel: "noopener noreferrer" }
+                  : {})}
+              >
+                <span className="flex size-10 shrink-0 items-center justify-center rounded-control bg-white/8 text-brand-orange transition-colors group-hover:bg-brand-orange group-hover:text-brand-navy">
+                  {item.icon}
+                </span>
+                <span className="flex flex-col leading-tight">
+                  <span className="text-[0.8125rem]">{item.label}</span>
+                  <span className="mt-0.5 font-semibold text-white">
+                    {item.value}
+                  </span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <div className="border-t border-white/10">
+      <div className="container-site py-6 text-[0.8125rem]">
+        <p>
+          © {company.legalName}. Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+);
+
+export default Footer;
