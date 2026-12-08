@@ -363,3 +363,94 @@ O website deve parecer uma extensão digital da identidade VENDMAZ.
 A identidade industrial deve estar presente, mas a experiência precisa continuar limpa, moderna, comercial e fácil de utilizar.
 
 A interface deve priorizar a apresentação dos produtos e a conversão em contatos comerciais.
+
+## 15. Arquivos oficiais da identidade visual
+
+Os arquivos oficiais da marca estão armazenados em:
+
+`public/images/brand/`
+
+### Logo para header
+
+Arquivo:
+
+`logo-header.png`
+
+Caminho público:
+
+`/images/brand/logo-header.png`
+
+Características:
+
+- Logotipo horizontal.
+- Versão com o M preto.
+- Destinado principalmente a fundos brancos e superfícies claras.
+
+Utilização:
+
+- Header.
+- Áreas de navegação.
+- Outras aplicações sobre fundos claros.
+
+### Logo para footer
+
+Arquivo:
+
+`logo-footer.png`
+
+Caminho público:
+
+`/images/brand/logo-footer.png`
+
+Características:
+
+- Logotipo horizontal.
+- Versão com o M branco.
+- Destinado principalmente a fundos escuros.
+
+Utilização:
+
+- Footer.
+- Seções institucionais com fundo azul-marinho.
+
+### Logo quadrado
+
+Arquivo:
+
+`logo-square.png`
+
+Caminho público:
+
+`/images/brand/logo-square.png`
+
+Características:
+
+- Versão quadrada da identidade visual.
+- Destinada a aplicações compactas.
+
+Utilização potencial:
+
+- Elementos gráficos compactos.
+- Composições que exigem proporção quadrada.
+- Aplicações secundárias da marca.
+
+Avaliar a legibilidade antes de utilizar em tamanhos reduzidos.
+
+### Favicon
+
+Arquivo:
+
+`src/app/favicon.ico`
+
+O favicon atual será utilizado pelo Next.js.
+
+Uma versão SVG poderá ser considerada futuramente.
+
+### Regras de utilização
+
+- Preservar os arquivos originais.
+- Não distorcer proporções.
+- Não aplicar alterações arbitrárias nas cores.
+- Utilizar a versão adequada ao contraste do fundo.
+- Preferir os arquivos oficiais em vez de recriar o logotipo com texto ou CSS.
+- Não utilizar o logo quadrado como substituto automático das versões horizontais.

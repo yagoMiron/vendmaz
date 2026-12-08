@@ -310,3 +310,45 @@ Possíveis evoluções:
 - E-commerce.
 
 Não antecipar essas camadas na versão inicial.
+
+## 15. Organização de imagens e assets
+
+Todos os arquivos visuais próprios da aplicação devem ficar em `public/`.
+
+As imagens devem ser organizadas por finalidade.
+
+Estrutura:
+
+```text
+public/
+└── images/
+    ├── brand/
+    │   ├── logo-header.png
+    │   ├── logo-footer.png
+    │   └── logo-square.png
+    │
+    ├── hero/
+    ├── categories/
+    └── sections/
+```
+
+Responsabilidade dos diretórios:
+
+- `brand/`: logotipos e identidade visual.
+- `hero/`: imagens utilizadas na apresentação principal.
+- `categories/`: imagens representativas das categorias comerciais.
+- `sections/`: imagens utilizadas em seções institucionais.
+
+Não adicionar imagens sem necessidade identificada.
+
+Imagens externas devem ter sua origem e licença de utilização verificadas antes de serem incorporadas ao projeto.
+
+Os caminhos públicos devem ser referenciados a partir da raiz:
+
+Exemplo:
+
+`/images/brand/logo-header.png`
+
+Para imagens da interface, utilizar preferencialmente `next/image`.
+
+Não utilizar o prefixo `public/` nos caminhos informados aos componentes.
