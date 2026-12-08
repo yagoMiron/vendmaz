@@ -11,7 +11,7 @@ const Header = () => (
         className="shrink-0 rounded-control"
         aria-label="VENDMAZ — voltar ao início"
       >
-        <Logo priority className="h-10 lg:h-12" />
+        <Logo preload className="h-10 lg:h-12" />
       </a>
 
       <nav aria-label="Navegação principal" className="hidden lg:block">

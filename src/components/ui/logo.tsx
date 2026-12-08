@@ -9,7 +9,7 @@ interface LogoProps {
   tone?: LogoTone;
   /** Defina a altura (ex.: `h-10`); a largura acompanha a proporção. */
   className?: string;
-  priority?: boolean;
+  preload?: boolean;
 }
 
 const LOGO_SOURCES: Record<LogoTone, string> = {
@@ -21,13 +21,13 @@ const LOGO_SOURCES: Record<LogoTone, string> = {
 const LOGO_WIDTH = 528;
 const LOGO_HEIGHT = 108;
 
-const Logo = ({ tone = "dark", className, priority = false }: LogoProps) => (
+const Logo = ({ tone = "dark", className, preload = false }: LogoProps) => (
   <Image
     src={LOGO_SOURCES[tone]}
     alt={company.legalName}
     width={LOGO_WIDTH}
     height={LOGO_HEIGHT}
-    priority={priority}
+    preload={preload}
     className={cn("w-auto", className)}
   />
 );

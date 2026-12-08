@@ -12,7 +12,7 @@ Não implementar etapas futuras antecipadamente.
 
 Status atual:
 
-Fase 2 (Design system e estrutura global) concluída, aguardando validação. Próxima etapa: Fase 3.
+Fases 2 e 3 implementadas, Fase 3 aguardando validação. Pendente na Fase 3: fotos das categorias e fotos atuais da loja. Próxima etapa: Fase 4.
 
 ## 3. Fase 1 — Inicialização
 
@@ -75,17 +75,29 @@ Implementar as seções de apresentação da empresa.
 
 Tarefas:
 
-- [ ] Implementar Hero.
-- [ ] Implementar seção de diferenciais.
-- [ ] Implementar seção de categorias.
-- [ ] Criar dados tipados das categorias.
-- [ ] Implementar seção Sobre.
-- [ ] Integrar imagens e materiais da marca.
-- [ ] Implementar navegação por âncoras.
+- [x] Implementar Hero.
+- [x] Implementar seção de diferenciais.
+- [x] Implementar seção de categorias.
+- [x] Criar dados tipados das categorias.
+- [x] Implementar seção Sobre.
+- [ ] Integrar imagens e materiais da marca. (parcial: ver registro abaixo)
+- [x] Implementar navegação por âncoras.
 
 Critério de conclusão:
 
 Visitante consegue conhecer a empresa e visualizar todas as categorias.
+
+Registro da Fase 3:
+
+- Seções em `src/components/sections/`: `hero`, `benefits`, `categories` e `about`.
+- Componentes de UI: `section-heading`, `category-card` e `slanted-image` (foto com corte diagonal inspirado no "V" do logotipo).
+- Categorias tipadas em `src/data/categories.ts`, com ícone do Lucide enquanto não houver foto.
+- Fotos provisórias da loja recuperadas do histórico do Git: `public/images/hero/store-front.jpg` e `public/images/sections/store-interior.jpg`. Estão desatualizadas e devem ser substituídas por fotos atuais.
+- **Pendente:** as fotos das 16 categorias. Cada item de `categories.ts` traz um comentário "Imagem desejada". Quando a foto for adicionada em `public/images/categories/` e o campo `image` for preenchido, o card passa a exibi-la automaticamente.
+- Mascote: não utilizado por enquanto (decisão de 08/12/2026).
+- Diferenciais e texto Sobre continuam como propostas editoriais a confirmar (CONTENT.md).
+- O botão "Consultar categoria" leva até `#orcamento` e expõe `data-category`. A seleção automática no formulário fica para a Fase 4.
+- Orçamento e Contato seguem como placeholders até a Fase 4.
 
 ## 6. Fase 4 — Conversão comercial
 
