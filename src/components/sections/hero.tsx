@@ -54,12 +54,12 @@ const Hero = () => (
         </a>
       </div>
 
-      {/* Foto provisória da fachada (desatualizada). Substituir por foto atual da loja. */}
+      {/* Foto provisória (stock). Substituir conforme docs/IMAGES.md. */}
       <SlantedImage
-        src="/images/hero/store-front.jpg"
-        alt="Fachada da loja VENDMAZ com portões laranja e produtos expostos"
-        width={1599}
-        height={899}
+        src="/images/hero/hero.jpg"
+        alt="Bancada de oficina com ferramentas e equipamentos organizados"
+        width={1200}
+        height={900}
         sizes="(min-width: 1264px) 600px, (min-width: 1024px) 48vw, 100vw"
         preload
         className="ml-3 sm:ml-4 lg:col-span-6 lg:ml-6"

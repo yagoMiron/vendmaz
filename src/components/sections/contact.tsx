@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Globe, Phone } from "lucide-react";
+import { Globe, MapPin, Phone } from "lucide-react";
 import ButtonLink from "@/components/ui/button-link";
 import SectionHeading from "@/components/ui/section-heading";
 import WhatsAppIcon from "@/components/icons/whatsapp-icon";
@@ -56,9 +56,8 @@ const channels: ContactChannel[] = [
 ];
 
 /*
- * CONTEÚDO A CONFIRMAR (CONTENT.md §8): endereço, e-mail, horário de
- * funcionamento e localização. O botão "Ver localização" entra quando o
- * endereço for confirmado.
+ * Endereço e link do mapa são opcionais (NEXT_PUBLIC_ADDRESS e
+ * NEXT_PUBLIC_MAPS_URL). CONTEÚDO A CONFIRMAR: e-mail e horário de funcionamento.
  */
 const Contact = () => (
   <section
@@ -86,6 +85,35 @@ const Contact = () => (
           </li>
         ))}
       </ul>
+
+      {company.address && (
+        <div className="mt-4 flex flex-col gap-5 rounded-card border border-border p-6 sm:flex-row sm:items-center sm:justify-between lg:p-7">
+          <div className="flex items-start gap-3">
+            <MapPin
+              className="mt-1 size-5 shrink-0 text-brand-orange"
+              strokeWidth={1.75}
+              aria-hidden="true"
+            />
+            <div>
+              <h3 className="text-sm font-semibold text-muted">Endereço</h3>
+              <address className="mt-1 text-lg leading-snug font-semibold text-brand-navy not-italic">
+                {company.address}
+              </address>
+            </div>
+          </div>
+          {company.mapsUrl && (
+            <ButtonLink
+              href={company.mapsUrl}
+              variant="secondary"
+              external
+              icon={<MapPin className="size-4.5" aria-hidden="true" />}
+              className="shrink-0"
+            >
+              Ver localização
+            </ButtonLink>
+          )}
+        </div>
+      )}
     </div>
   </section>
 );

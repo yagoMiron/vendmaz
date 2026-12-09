@@ -51,29 +51,32 @@ Arquivos oficiais já existentes em `public/images/brand/`. Detalhes de uso em `
 
 Seção de abertura da página (`src/components/sections/hero.tsx`).
 
-- [ ] `public/images/hero/store-front.jpg`
-  - **Situação:** existe uma foto provisória e desatualizada da fachada. Substituir pelo mesmo nome de arquivo.
-  - **Descrição:** fachada ou área de exposição atual da loja VENDMAZ, mostrando a identidade da empresa (laranja e azul) e produtos expostos. Foto real da empresa tem prioridade sobre banco de imagens.
+Decisão de 09/12/2026: as fotos da loja antiga **não** serão usadas, e a empresa atende somente CNPJ. Usar fotografias de banco de imagens (stock). Hoje o arquivo é uma cópia provisória de uma foto de categoria.
+
+- [ ] `public/images/hero/hero.jpg`
+  - **Situação:** provisória. Substituir pelo mesmo nome de arquivo.
+  - **Descrição:** ambiente profissional que represente o público B2B: obra, canteiro com equipamentos, oficina ou depósito industrial organizado, com ferramentas e materiais. Sem logotipos de terceiros legíveis e sem pessoas identificáveis.
   - **Orientação:** paisagem (retangular horizontal).
-  - **Proporção:** 16:11.
+  - **Proporção:** 16:11 (ou 4:3; o site recorta automaticamente).
   - **Resolução mínima:** 1600 × 1100 px.
   - **Resolução recomendada:** 2000 × 1375 px.
   - **Fundo:** foto completa, sem transparência.
   - **Edição:**
     - o canto **superior esquerdo** recebe um corte diagonal que remove cerca de 14% da largura no topo, chegando a zero na base;
     - não posicionar elementos importantes nessa área;
-    - deixar o assunto principal no centro ou à direita.
+    - deixar o assunto principal no centro ou à direita;
+    - alinhar o tratamento de cor com as fotos das categorias.
   - **Origem:** _a preencher_.
 
 ## 5. Sobre a VENDMAZ
 
 Seção institucional em azul-marinho (`src/components/sections/about.tsx`).
 
-- [ ] `public/images/sections/store-interior.jpg`
-  - **Situação:** existe uma foto provisória e desatualizada do interior. Substituir pelo mesmo nome de arquivo.
-  - **Descrição:** interior atual da loja com prateleiras organizadas, variedade de produtos (ferramentas, cabos, materiais) e, se possível, um balcão de atendimento.
+- [ ] `public/images/sections/about.jpg`
+  - **Situação:** provisória. Substituir pelo mesmo nome de arquivo.
+  - **Descrição:** stock que transmita variedade e organização de materiais: prateleiras de ferragens e ferramentas, depósito de materiais, estoque de produtos industriais.
   - **Orientação:** paisagem.
-  - **Proporção:** 16:11.
+  - **Proporção:** 16:11 (ou 4:3).
   - **Resolução mínima:** 1600 × 1100 px.
   - **Resolução recomendada:** 2000 × 1375 px.
   - **Fundo:** foto completa, sem transparência.
@@ -85,7 +88,7 @@ Seção institucional em azul-marinho (`src/components/sections/about.tsx`).
 
 ## 6. Categorias de produtos
 
-Cards da seção Produtos (`src/components/sections/categories.tsx`). Enquanto a foto não existe, o card mostra um ícone.
+Cards da seção Produtos (`src/components/sections/categories.tsx`). As 16 fotos já foram adicionadas (stock) e estão ativas.
 
 ### Requisitos comuns às 16 imagens
 
@@ -138,7 +141,27 @@ Cards da seção Produtos (`src/components/sections/categories.tsx`). Enquanto a
 
 Origem das imagens de categorias: _a preencher_.
 
-## 7. SEO e compartilhamento (Fase 5)
+## 7. Parceiros (fornecedores)
+
+Logotipos exibidos na seção "Nossos parceiros" (`src/components/sections/partners.tsx`). A seção só aparece quando existir ao menos um parceiro em `src/data/partners.ts`. A lista de fornecedores será enviada pela empresa.
+
+- **Pasta:** `public/images/partners/`.
+- **Nome:** o nome do fornecedor em minúsculas, sem acentos, com hífens (ex.: `nome-do-fornecedor.png`).
+- **Formato:** SVG (preferido) ou PNG.
+- **Orientação:** paisagem; logotipos muito quadrados ou verticais ficam pequenos.
+- **Resolução mínima (PNG):** 400 × 160 px. Recomendada: 600 × 240 px.
+- **Fundo:** **transparente**, porque o logotipo aparece sobre um cartão branco. Se o logotipo só existir com fundo colorido, enviar a versão com fundo branco.
+- **Edição:**
+  - recortar as margens vazias em volta do logotipo;
+  - usar a versão colorida original (o site a exibe em cinza e mostra a cor ao passar o mouse);
+  - usar somente logotipos que a VENDMAZ tenha autorização para exibir.
+- **Ativação:** adicionar cada fornecedor em `src/data/partners.ts` (nome, caminho do logotipo e, opcionalmente, o site). O nome vira o texto alternativo da imagem.
+
+| Status | Arquivo (`public/images/partners/`) | Fornecedor |
+| ------ | ----------------------------------- | ---------- |
+| [ ] | _a definir, aguardando a lista da empresa_ | |
+
+## 8. SEO e compartilhamento (Fase 5)
 
 - [ ] `public/images/brand/og-image.jpg`
   - **Descrição:** imagem exibida quando o link do site é compartilhado no WhatsApp, em redes sociais e no Google. Sugestão: logotipo VENDMAZ sobre fundo azul-marinho `#101F46` com uma foto de produtos ou da loja ao lado, e o texto "Comércio e Representações".
@@ -163,7 +186,7 @@ Origem das imagens de categorias: _a preencher_.
   - **Resolução exata:** 180 × 180 px.
   - **Fundo:** branco sólido, sem transparência (o iOS preenche áreas transparentes com preto).
 
-## 8. Uso futuro (não utilizado no momento)
+## 9. Uso futuro (não utilizado no momento)
 
 ### Mascote
 

@@ -12,7 +12,7 @@ Não implementar etapas futuras antecipadamente.
 
 Status atual:
 
-Fases 2 a 4 implementadas e Fase 5 em andamento. Pendentes: definição do envio de e-mail (Google Workspace) e e-mail de destino; imagens restantes em `docs/IMAGES.md`; revisão de acessibilidade e Lighthouse.
+Fases 2 a 4 implementadas e Fase 5 em andamento. Ver `docs/PENDENCIAS.md` para o que depende da empresa e do responsável pelo projeto.
 
 ## 3. Fase 1 — Inicialização
 
@@ -114,7 +114,7 @@ Tarefas:
 - [x] Implementar seleção de categoria.
 - [x] Implementar validação frontend.
 - [x] Implementar validação backend.
-- [ ] Escolher serviço de envio de e-mail. (proposta: Resend, aguardando aprovação)
+- [x] Escolher serviço de envio de e-mail. (SMTP do Google Workspace via `nodemailer`, aprovado em 09/12/2026)
 - [x] Implementar integração de e-mail. (código pronto; depende da conta e das variáveis de ambiente)
 - [x] Configurar proteção contra spam.
 - [x] Implementar feedback de sucesso e erro.
@@ -135,8 +135,8 @@ Registro da Fase 4:
   - limite de 5 envios a cada 10 min por IP (em memória);
   - validação no servidor;
   - sem registrar dados pessoais nos logs.
-- Envio isolado em `lib/email/`, usando a interface `EmailProvider`. A implementação Resend usa `fetch`, sem dependência nova. Sem variáveis de ambiente, a API responde 503 e o site mostra erro com opção de enviar pelo WhatsApp: o sucesso nunca é simulado.
-- Variáveis em `.env.example`: `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` e `CONTACT_TO_EMAIL`.
+- Envio isolado em `lib/email/`, usando a interface `EmailProvider`. A implementação SMTP usa `nodemailer` (substituiu a proposta inicial do Resend). Sem variáveis de ambiente, a API responde 503 e o site mostra erro com opção de enviar pelo WhatsApp: o sucesso nunca é simulado.
+- Variáveis em `.env.example`: `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_HOST`, `SMTP_PORT`, `CONTACT_FROM_EMAIL` e `CONTACT_TO_EMAIL`.
 - Mensagem de WhatsApp com categoria: variação da mensagem de orçamento do CONTENT.md, a validar.
 - A mensagem de erro para falha no servidor é distinta da de dados inválidos (CONTENT.md tem só a segunda).
 - Aviso de privacidade curto no formulário, marcado como conteúdo a confirmar até existir a política aprovada.
@@ -241,3 +241,6 @@ Nenhuma dessas funcionalidades pertence à versão inicial.
 - Textos sugeridos aprovados: mensagem de WhatsApp com categoria, aviso de privacidade do formulário e mensagem de erro de servidor. A empresa pode alterá-los depois.
 - Categorias com fotos reais (stock), sem ícones de reserva.
 - SEO: metadata, Open Graph, canonical, `robots.ts`, `sitemap.ts` e JSON-LD (`LocalBusiness`) só com nome, site, logo e telefones. Endereço, horário e redes sociais entram quando confirmados.
+- 09/12/2026: fotos da loja antiga descartadas (a empresa atende somente CNPJ); Hero e Sobre usam fotos stock provisórias.
+- 09/12/2026: envio de e-mail por SMTP do Google Workspace com `nodemailer`.
+- 09/12/2026: endereço e link do mapa opcionais por variável de ambiente; seção "Nossos parceiros" criada (oculta até haver fornecedores).

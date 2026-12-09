@@ -12,6 +12,9 @@ const StructuredData = () => {
     name: company.legalName,
     url: company.website.url,
     logo: `${company.website.url}/images/brand/logo-header.png`,
+    ...(company.address
+      ? { address: { "@type": "PostalAddress", streetAddress: company.address } }
+      : {}),
     telephone: [`+${company.phone.href.replace("tel:+", "")}`, `+${WHATSAPP_NUMBER}`],
   };
 

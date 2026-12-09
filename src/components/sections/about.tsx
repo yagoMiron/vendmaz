@@ -16,12 +16,12 @@ const About = () => (
     className="section-y overflow-hidden bg-brand-navy"
   >
     <div className="container-site grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
-      {/* Foto provisória do interior da loja (desatualizada). Substituir por foto atual. */}
+      {/* Foto provisória (stock). Substituir conforme docs/IMAGES.md. */}
       <SlantedImage
-        src="/images/sections/store-interior.jpg"
-        alt="Interior da loja VENDMAZ com ferramentas, cabos e materiais expostos"
-        width={1599}
-        height={899}
+        src="/images/sections/about.jpg"
+        alt="Perfis e vigas de aço empilhados em um pátio de armazenamento"
+        width={1200}
+        height={900}
         sizes="(min-width: 1264px) 560px, (min-width: 1024px) 45vw, 100vw"
         slant="right"
         className="mr-3 sm:mr-4 lg:col-span-6"

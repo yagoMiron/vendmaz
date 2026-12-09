@@ -183,13 +183,11 @@ Os dados deverão ser centralizados em `src/data/categories.ts`.
 
 Evitar repetir informações manualmente em vários componentes.
 
-## 7. WhatsApp
+## 7. WhatsApp e dados de contato
 
 Centralizar o número comercial e a construção dos links em `src/lib/whatsapp.ts`.
 
-Número:
-
-5567984575415
+Número: definido pela variável `NEXT_PUBLIC_WHATSAPP_NUMBER`.
 
 Permitir a geração de mensagens personalizadas.
 
@@ -233,12 +231,13 @@ Não simular envio bem-sucedido quando a integração não estiver configurada.
 
 - Rota: `src/app/api/contact/route.ts`.
 - Validação compartilhada (cliente e servidor): `src/lib/contact-validation.ts`.
-- Provedor de e-mail: interface `EmailProvider` em `src/lib/email/types.ts`, com a implementação Resend em `src/lib/email/resend.ts` (API HTTP com `fetch`, sem SDK). Para trocar de provedor, crie outra implementação e selecione-a em `src/lib/email/index.ts`.
-- Modelo do e-mail: `src/lib/email/quote-template.ts`. Os dados do visitante são escapados no HTML.
+- Provedor de e-mail: interface `EmailProvider` em `src/lib/email/types.ts`, com a implementação SMTP em `src/lib/email/smtp.ts` usando `nodemailer` (dependência aprovada em 09/12/2026). Pensada para o Google Workspace (`smtp.gmail.com`, porta 465, "senha de app"). Para trocar de provedor, crie outra implementação e selecione-a em `src/lib/email/index.ts`.
+- Modelo do e-mail: `src/lib/email/quote-template.ts`. Os dados do visitante são escapados no HTML. O visitante, quando informa e-mail, vira o "responder para".
 - Variáveis de ambiente, documentadas em `.env.example`:
-  - `RESEND_API_KEY`;
-  - `CONTACT_FROM_EMAIL`: remetente verificado;
-  - `CONTACT_TO_EMAIL`: destino comercial.
+  - `SMTP_USER` e `SMTP_PASSWORD`: conta e senha de app;
+  - `SMTP_HOST` e `SMTP_PORT`: opcionais;
+  - `CONTACT_FROM_EMAIL`: opcional, padrão `SMTP_USER`;
+  - `CONTACT_TO_EMAIL`: e-mail do vendedor responsável.
 - Antispam: honeypot, tempo mínimo de preenchimento e limite por IP em memória. Se a hospedagem for serverless e houver abuso, avaliar um limitador persistente ou CAPTCHA (exigiria aprovação).
 
 ## 9. Banco de dados
@@ -364,3 +363,16 @@ Exemplo:
 Para imagens da interface, utilizar preferencialmente `next/image`.
 
 Não utilizar o prefixo `public/` nos caminhos informados aos componentes.
+
+## 16. Variáveis de ambiente e dados de contato
+
+Telefone, WhatsApp, URL do site, endereço e link do mapa não ficam no código. São lidos em `src/lib/site-config.ts` a partir de `NEXT_PUBLIC_PHONE`, `NEXT_PUBLIC_WHATSAPP_NUMBER`, `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_ADDRESS` e `NEXT_PUBLIC_MAPS_URL`.
+
+- As três primeiras são obrigatórias: o build falha se faltarem, para não publicar dados inventados.
+- Endereço e mapa são opcionais: sem eles, o bloco de endereço não aparece.
+- Valores `NEXT_PUBLIC_*` são embutidos no build; alterar exige novo build.
+- Ver `.env.example`.
+
+## 17. Parceiros
+
+A seção de parceiros lê `src/data/partners.ts` e só é exibida quando a lista tem itens. Logotipos em `public/images/partners/` (ver `docs/IMAGES.md`).

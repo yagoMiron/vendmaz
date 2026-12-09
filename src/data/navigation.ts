@@ -7,6 +7,7 @@ export interface NavigationItem {
 export const SECTION_IDS = {
   home: "inicio",
   products: "produtos",
+  partners: "parceiros",
   about: "sobre",
   quote: "orcamento",
   contact: "contato",

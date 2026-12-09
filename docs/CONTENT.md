@@ -225,6 +225,16 @@ Ação:
 
 Rolar até o formulário de orçamento e selecionar automaticamente a categoria correspondente.
 
+### Seção de parceiros (proposta, 09/12/2026)
+
+Posição: após as categorias, antes de "Sobre".
+
+Título:
+
+Nossos parceiros
+
+Conteúdo: logotipos dos fornecedores informados pela empresa. A seção só é exibida quando houver parceiros cadastrados. Não incluir texto que afirme exclusividade, representação oficial ou condições comerciais sem confirmação.
+
 ## 6. Sobre a empresa
 
 ### Título
@@ -342,9 +352,11 @@ Conversar pelo WhatsApp.
 
 Ver localização.
 
+Endereço e botão "Ver localização": exibidos a partir das variáveis `NEXT_PUBLIC_ADDRESS` e `NEXT_PUBLIC_MAPS_URL`. Sem elas, o bloco não aparece.
+
 Observação:
 
-Endereço, e-mail, horário de funcionamento e localização ainda precisam ser confirmados.
+E-mail comercial e horário de funcionamento ainda precisam ser confirmados.
 
 ## 9. Footer
 

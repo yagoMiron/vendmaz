@@ -13,6 +13,12 @@ const requireValue = (name: string, value: string | undefined): string => {
   return value.trim();
 };
 
+/** Variável opcional: vazia ou ausente significa "ainda não informado". */
+const optionalValue = (value: string | undefined): string | undefined => {
+  const trimmed = value?.trim();
+  return trimmed ? trimmed : undefined;
+};
+
 const digitsOnly = (value: string): string => value.replace(/\D/g, "");
 
 /** Formata telefone brasileiro com DDI: 556725251312 → (67) 2525-1312. */
@@ -38,7 +44,14 @@ const siteUrl = requireValue(
   process.env.NEXT_PUBLIC_SITE_URL,
 ).replace(/\/+$/, "");
 
+const address = optionalValue(process.env.NEXT_PUBLIC_ADDRESS);
+const mapsUrl = optionalValue(process.env.NEXT_PUBLIC_MAPS_URL);
+
 export const siteConfig = {
+  /** Endereço da loja (NEXT_PUBLIC_ADDRESS). Quando ausente, a página não exibe o bloco. */
+  address,
+  /** Link do Google Maps (NEXT_PUBLIC_MAPS_URL). Quando ausente, o botão "Ver localização" não aparece. */
+  mapsUrl,
   /** Telefone fixo no formato internacional, só dígitos. */
   phone: {
     number: phoneDigits,

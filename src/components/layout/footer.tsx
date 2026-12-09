@@ -1,4 +1,4 @@
-import { Phone } from "lucide-react";
+import { MapPin, Phone } from "lucide-react";
 import type { ReactNode } from "react";
 import Logo from "@/components/ui/logo";
 import ButtonLink from "@/components/ui/button-link";
@@ -14,7 +14,7 @@ import {
 interface FooterContactItem {
   label: string;
   value: string;
-  href: string;
+  href?: string;
   icon: ReactNode;
   external?: boolean;
 }
@@ -34,6 +34,16 @@ const contactItems: FooterContactItem[] = [
     external: true,
   },
 ];
+
+if (company.address) {
+  contactItems.push({
+    label: "Endereço",
+    value: company.address,
+    href: company.mapsUrl,
+    icon: <MapPin className="size-4.5" aria-hidden="true" />,
+    external: Boolean(company.mapsUrl),
+  });
+}
 
 const navigationLinks = [...mainNavigation, quoteCta];
 
@@ -78,15 +88,9 @@ const Footer = () => (
       <div className="lg:col-span-4">
         <h2 className={FOOTER_HEADING_CLASSES}>Contato</h2>
         <ul className="mt-5 space-y-4">
-          {contactItems.map((item) => (
-            <li key={item.label}>
-              <a
-                href={item.href}
-                className="group flex items-center gap-3"
-                {...(item.external
-                  ? { target: "_blank", rel: "noopener noreferrer" }
-                  : {})}
-              >
+          {contactItems.map((item) => {
+            const content = (
+              <>
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-control bg-white/8 text-brand-orange transition-colors group-hover:bg-brand-orange group-hover:text-brand-navy">
                   {item.icon}
                 </span>
@@ -96,9 +100,27 @@ const Footer = () => (
                     {item.value}
                   </span>
                 </span>
-              </a>
-            </li>
-          ))}
+              </>
+            );
+
+            return (
+              <li key={item.label}>
+                {item.href ? (
+                  <a
+                    href={item.href}
+                    className="group flex items-center gap-3"
+                    {...(item.external
+                      ? { target: "_blank", rel: "noopener noreferrer" }
+                      : {})}
+                  >
+                    {content}
+                  </a>
+                ) : (
+                  <div className="group flex items-center gap-3">{content}</div>
+                )}
+              </li>
+            );
+          })}
         </ul>
       </div>
     </div>

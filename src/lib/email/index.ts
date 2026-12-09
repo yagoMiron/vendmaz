@@ -1,25 +1,31 @@
-import { createResendProvider } from "@/lib/email/resend";
+import { createSmtpProvider } from "@/lib/email/smtp";
 import type { EmailProvider } from "@/lib/email/types";
+
+const DEFAULT_SMTP_HOST = "smtp.gmail.com";
+const DEFAULT_SMTP_PORT = 465;
 
 /**
  * Retorna o provedor configurado ou `null` quando faltam variáveis de
  * ambiente. Nesse caso a API responde erro: o envio nunca é simulado.
- *
- * Variáveis (ver .env.example):
- * - RESEND_API_KEY
- * - CONTACT_FROM_EMAIL  remetente verificado no provedor
- * - CONTACT_TO_EMAIL    e-mail comercial que recebe as solicitações
+ * Variáveis documentadas em .env.example.
  */
 export const getEmailProvider = (): EmailProvider | null => {
-  const apiKey = process.env.RESEND_API_KEY;
-  const from = process.env.CONTACT_FROM_EMAIL;
+  const user = process.env.SMTP_USER;
+  const password = process.env.SMTP_PASSWORD;
   const to = process.env.CONTACT_TO_EMAIL;
 
-  if (!apiKey || !from || !to) {
+  if (!user || !password || !to) {
     return null;
   }
 
-  return createResendProvider({ apiKey, from, to });
+  return createSmtpProvider({
+    host: process.env.SMTP_HOST || DEFAULT_SMTP_HOST,
+    port: Number(process.env.SMTP_PORT) || DEFAULT_SMTP_PORT,
+    user,
+    password,
+    from: process.env.CONTACT_FROM_EMAIL || user,
+    to,
+  });
 };
 
 export type { EmailMessage, EmailProvider } from "@/lib/email/types";
