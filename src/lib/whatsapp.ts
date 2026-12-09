@@ -9,6 +9,13 @@ export const WHATSAPP_MESSAGES = {
     "Olá! Gostaria de solicitar um orçamento e obter mais informações sobre os produtos da VENDMAZ.",
 } as const;
 
+/**
+ * Mensagem de orçamento com a categoria escolhida.
+ * Variação da mensagem `quote` (CONTENT.md §7). Texto a validar com a empresa.
+ */
+export const buildCategoryQuoteMessage = (categoryName: string): string =>
+  `Olá! Gostaria de solicitar um orçamento e obter mais informações sobre os produtos da categoria ${categoryName} da VENDMAZ.`;
+
 /** Gera um link oficial `https://wa.me/` com a mensagem codificada. */
 export const buildWhatsAppUrl = (message?: string): string => {
   const baseUrl = `https://wa.me/${WHATSAPP_NUMBER}`;

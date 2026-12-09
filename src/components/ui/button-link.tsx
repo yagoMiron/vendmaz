@@ -34,6 +34,20 @@ const SIZE_CLASSES: Record<ButtonSize, string> = {
   lg: "h-13 px-7 text-base",
 };
 
+/** Classes de botão reutilizáveis também em `<button>` (ex.: formulários). */
+export const buttonClasses = (
+  variant: ButtonVariant = "primary",
+  size: ButtonSize = "md",
+  className?: string,
+): string =>
+  cn(
+    BASE_CLASSES,
+    VARIANT_CLASSES[variant],
+    SIZE_CLASSES[size],
+    "disabled:cursor-not-allowed disabled:opacity-70 disabled:active:translate-y-0",
+    className,
+  );
+
 const ButtonLink = ({
   href,
   variant = "primary",
@@ -46,12 +60,7 @@ const ButtonLink = ({
 }: ButtonLinkProps) => (
   <a
     href={href}
-    className={cn(
-      BASE_CLASSES,
-      VARIANT_CLASSES[variant],
-      SIZE_CLASSES[size],
-      className,
-    )}
+    className={buttonClasses(variant, size, className)}
     {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
     {...rest}
   >

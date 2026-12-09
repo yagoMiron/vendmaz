@@ -12,7 +12,7 @@ Não implementar etapas futuras antecipadamente.
 
 Status atual:
 
-Fases 2 e 3 implementadas, Fase 3 aguardando validação. Pendente na Fase 3: fotos das categorias e fotos atuais da loja. Próxima etapa: Fase 4.
+Fases 2, 3 e 4 implementadas. Fase 4 aguardando validação e definição do serviço de e-mail e do e-mail comercial de destino. Pendente na Fase 3: imagens (ver `docs/IMAGES.md`). Próxima etapa: Fase 5.
 
 ## 3. Fase 1 — Inicialização
 
@@ -107,22 +107,41 @@ Implementar os canais de contato.
 
 Tarefas:
 
-- [ ] Centralizar número do WhatsApp.
-- [ ] Implementar links dinâmicos de WhatsApp.
-- [ ] Implementar botão flutuante.
-- [ ] Implementar formulário.
-- [ ] Implementar seleção de categoria.
-- [ ] Implementar validação frontend.
-- [ ] Implementar validação backend.
-- [ ] Escolher serviço de envio de e-mail.
-- [ ] Implementar integração de e-mail.
-- [ ] Configurar proteção contra spam.
-- [ ] Implementar feedback de sucesso e erro.
-- [ ] Configurar destino comercial.
+- [x] Centralizar número do WhatsApp.
+- [x] Implementar links dinâmicos de WhatsApp.
+- [x] Implementar botão flutuante.
+- [x] Implementar formulário.
+- [x] Implementar seleção de categoria.
+- [x] Implementar validação frontend.
+- [x] Implementar validação backend.
+- [ ] Escolher serviço de envio de e-mail. (proposta: Resend, aguardando aprovação)
+- [x] Implementar integração de e-mail. (código pronto; depende da conta e das variáveis de ambiente)
+- [x] Configurar proteção contra spam.
+- [x] Implementar feedback de sucesso e erro.
+- [ ] Configurar destino comercial. (aguardando o e-mail comercial)
 
 Critério de conclusão:
 
 WhatsApp funcional e formulário capaz de enviar solicitações reais.
+
+Registro da Fase 4:
+
+- Seções `quote` (Orçamento) e `contact` (Contato), e botão flutuante `layout/whatsapp-float`.
+- Formulário em `components/forms/quote-form.tsx`, o único Client Component da seção. Tem máscara de telefone, validação ao enviar, revalidação enquanto o usuário corrige e foco no primeiro campo inválido. "Consultar categoria" nos cards pré-seleciona a categoria.
+- Validação compartilhada entre cliente e servidor em `lib/contact-validation.ts`.
+- API `POST /api/contact`:
+  - limite de tamanho;
+  - honeypot e tempo mínimo de preenchimento (3 s);
+  - limite de 5 envios a cada 10 min por IP (em memória);
+  - validação no servidor;
+  - sem registrar dados pessoais nos logs.
+- Envio isolado em `lib/email/`, usando a interface `EmailProvider`. A implementação Resend usa `fetch`, sem dependência nova. Sem variáveis de ambiente, a API responde 503 e o site mostra erro com opção de enviar pelo WhatsApp: o sucesso nunca é simulado.
+- Variáveis em `.env.example`: `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` e `CONTACT_TO_EMAIL`.
+- Mensagem de WhatsApp com categoria: variação da mensagem de orçamento do CONTENT.md, a validar.
+- A mensagem de erro para falha no servidor é distinta da de dados inválidos (CONTENT.md tem só a segunda).
+- Aviso de privacidade curto no formulário, marcado como conteúdo a confirmar até existir a política aprovada.
+- Contato: "Ver localização", endereço, e-mail e horário omitidos até a confirmação.
+- Testes da API executados: JSON inválido (400), validação (422), honeypot (400), envio rápido (400), sem configuração (503), limite de envios (429) e provedor inacessível (502).
 
 ## 7. Fase 5 — SEO e otimização
 

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Barlow_Condensed, Inter } from "next/font/google";
 import Header from "@/components/layout/header";
 import Footer from "@/components/layout/footer";
+import WhatsAppFloat from "@/components/layout/whatsapp-float";
 import { company } from "@/data/company";
 import "./globals.css";
 
@@ -43,6 +44,7 @@ const RootLayout = ({ children }: LayoutProps<"/">) => (
         {children}
       </main>
       <Footer />
+      <WhatsAppFloat />
     </body>
   </html>
 );

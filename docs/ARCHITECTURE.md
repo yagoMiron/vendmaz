@@ -229,6 +229,18 @@ Utilizar variáveis de ambiente para informações sensíveis.
 
 Não simular envio bem-sucedido quando a integração não estiver configurada.
 
+### Implementação atual
+
+- Rota: `src/app/api/contact/route.ts`.
+- Validação compartilhada (cliente e servidor): `src/lib/contact-validation.ts`.
+- Provedor de e-mail: interface `EmailProvider` em `src/lib/email/types.ts`, com a implementação Resend em `src/lib/email/resend.ts` (API HTTP com `fetch`, sem SDK). Para trocar de provedor, crie outra implementação e selecione-a em `src/lib/email/index.ts`.
+- Modelo do e-mail: `src/lib/email/quote-template.ts`. Os dados do visitante são escapados no HTML.
+- Variáveis de ambiente, documentadas em `.env.example`:
+  - `RESEND_API_KEY`;
+  - `CONTACT_FROM_EMAIL`: remetente verificado;
+  - `CONTACT_TO_EMAIL`: destino comercial.
+- Antispam: honeypot, tempo mínimo de preenchimento e limite por IP em memória. Se a hospedagem for serverless e houver abuso, avaliar um limitador persistente ou CAPTCHA (exigiria aprovação).
+
 ## 9. Banco de dados
 
 Não utilizar banco de dados nesta versão.

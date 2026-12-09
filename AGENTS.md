@@ -11,6 +11,7 @@ Antes de implementar qualquer funcionalidade ou modificar componentes, consulte 
 - `docs/ARCHITECTURE.md`: tecnologias e padrões arquiteturais.
 - `docs/CONTENT.md`: textos, seções e conteúdo comercial.
 - `docs/ROADMAP.md`: etapas e prioridades de desenvolvimento.
+- `docs/IMAGES.md`: imagens necessárias, caminhos e requisitos de cada arquivo.
 
 Esses documentos representam as decisões aprovadas para o projeto.
 
