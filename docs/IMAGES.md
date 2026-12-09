@@ -117,24 +117,24 @@ Cards da seção Produtos (`src/components/sections/categories.tsx`). Enquanto a
 
 ### Lista
 
-| Status | Arquivo (`public/images/categories/`) | Categoria | Descrição da imagem |
-| ------ | ------------------------------------- | --------- | ------------------- |
-| [ ] | `parafusos.jpg` | Parafusos | Close de parafusos sextavados, porcas e arruelas de aço. |
-| [ ] | `maquinas-eletricas.jpg` | Máquinas elétricas | Furadeira, parafusadeira ou esmerilhadeira elétrica sobre bancada de trabalho. |
-| [ ] | `ferramentas.jpg` | Ferramentas | Jogo de chaves combinadas, alicates e martelo organizados. |
-| [ ] | `hidraulica.jpg` | Hidráulica | Conexões e tubos de PVC: joelhos, luvas, registros. |
-| [ ] | `eletrica.jpg` | Elétrica | Rolos de cabo elétrico coloridos e disjuntores. |
-| [ ] | `utilidades.jpg` | Utilidades | Itens de uso geral: fitas, abraçadeiras, organizadores, escovas. |
-| [ ] | `epis.jpg` | EPIs | Capacete, luvas, óculos e protetor auricular reunidos. |
-| [ ] | `selantes.jpg` | Selantes | Aplicação de silicone ou selante com pistola em uma junta. |
-| [ ] | `abrasivos.jpg` | Abrasivos | Discos de corte e desbaste e folhas de lixa. |
-| [ ] | `solda.jpg` | Solda | Soldagem em andamento com faíscas, ou eletrodos e máscara de solda. |
-| [ ] | `tinta.jpg` | Tinta | Rolo e bandeja de pintura com tinta; latas sem rótulo visível. |
-| [ ] | `ferragens.jpg` | Ferragens | Dobradiças, fechaduras, cadeados e puxadores. |
-| [ ] | `correias.jpg` | Correias | Correias em V e polias. |
-| [ ] | `lonas.jpg` | Lonas | Lona dobrada ou cobrindo material em uma obra. |
-| [ ] | `material-para-construcao.jpg` | Material para construção | Tijolos, blocos e sacos de cimento em obra. |
-| [ ] | `ferro-e-aco.jpg` | Ferro e aço | Vergalhões, perfis e chapas de aço empilhados. |
+| Status | Arquivo (`public/images/categories/`) | Categoria                | Descrição da imagem                                                            |
+| ------ | ------------------------------------- | ------------------------ | ------------------------------------------------------------------------------ |
+| [x]    | `parafusos.jpg`                       | Parafusos                | Close de parafusos sextavados, porcas e arruelas de aço.                       |
+| [x]    | `maquinas-eletricas.jpg`              | Máquinas elétricas       | Furadeira, parafusadeira ou esmerilhadeira elétrica sobre bancada de trabalho. |
+| [x]    | `ferramentas.jpg`                     | Ferramentas              | Jogo de chaves combinadas, alicates e martelo organizados.                     |
+| [x]    | `hidraulica.jpg`                      | Hidráulica               | Conexões e tubos de PVC: joelhos, luvas, registros.                            |
+| [x]    | `eletrica.jpg`                        | Elétrica                 | Rolos de cabo elétrico coloridos e disjuntores.                                |
+| [x]    | `utilidades.jpg`                      | Utilidades               | Itens de uso geral: fitas, abraçadeiras, organizadores, escovas.               |
+| [x]    | `epis.jpg`                            | EPIs                     | Capacete, luvas, óculos e protetor auricular reunidos.                         |
+| [x]    | `selantes.jpg`                        | Selantes                 | Aplicação de silicone ou selante com pistola em uma junta.                     |
+| [x]    | `abrasivos.jpg`                       | Abrasivos                | Discos de corte e desbaste e folhas de lixa.                                   |
+| [x]    | `solda.jpg`                           | Solda                    | Soldagem em andamento com faíscas, ou eletrodos e máscara de solda.            |
+| [x]    | `tinta.jpg`                           | Tinta                    | Rolo e bandeja de pintura com tinta; latas sem rótulo visível.                 |
+| [x]    | `ferragens.jpg`                       | Ferragens                | Dobradiças, fechaduras, cadeados e puxadores.                                  |
+| [x]    | `correias.jpg`                        | Correias                 | Correias em V e polias.                                                        |
+| [x]    | `lonas.jpg`                           | Lonas                    | Lona dobrada ou cobrindo material em uma obra.                                 |
+| [x]    | `material-para-construcao.jpg`        | Material para construção | Tijolos, blocos e sacos de cimento em obra.                                    |
+| [x]    | `ferro-e-aco.jpg`                     | Ferro e aço              | Vergalhões, perfis e chapas de aço empilhados.                                 |
 
 Origem das imagens de categorias: _a preencher_.
 
