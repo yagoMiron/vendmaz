@@ -1,6 +1,8 @@
+import { siteConfig } from "@/lib/site-config";
+
 /**
  * Informações comerciais da VENDMAZ.
- * Somente dados confirmados em docs/PROJECT.md e docs/CONTENT.md.
+ * Telefone, WhatsApp e site vêm de variáveis de ambiente (src/lib/site-config.ts).
  *
  * Pendentes (não inventar): endereço, e-mail comercial, horário de
  * funcionamento, redes sociais e política de privacidade.
@@ -28,12 +30,6 @@ export const company: CompanyInfo = {
   legalName: "VENDMAZ Comércio e Representações",
   shortDescription:
     "Comercialização de materiais, ferramentas, equipamentos e suprimentos para os segmentos de construção, manutenção e indústria.",
-  phone: {
-    display: "(67) 2525-1312",
-    href: "tel:+556725251312",
-  },
-  website: {
-    display: "www.vendmaz.com.br",
-    url: "https://www.vendmaz.com.br",
-  },
+  phone: siteConfig.phone,
+  website: siteConfig.website,
 };

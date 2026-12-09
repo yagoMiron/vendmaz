@@ -334,7 +334,7 @@ const QuoteForm = () => {
       </div>
 
       <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        {/* CONTEÚDO A CONFIRMAR: aviso de privacidade (LGPD) até existir a política aprovada. */}
+        {/* Aviso provisório de privacidade (LGPD) até existir a política aprovada. */}
         <p className="text-[0.8125rem] leading-relaxed text-muted sm:max-w-xs">
           Seus dados serão usados apenas para responder a esta solicitação.
         </p>

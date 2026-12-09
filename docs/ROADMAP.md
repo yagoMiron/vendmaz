@@ -12,7 +12,7 @@ Não implementar etapas futuras antecipadamente.
 
 Status atual:
 
-Fases 2, 3 e 4 implementadas. Fase 4 aguardando validação e definição do serviço de e-mail e do e-mail comercial de destino. Pendente na Fase 3: imagens (ver `docs/IMAGES.md`). Próxima etapa: Fase 5.
+Fases 2 a 4 implementadas e Fase 5 em andamento. Pendentes: definição do envio de e-mail (Google Workspace) e e-mail de destino; imagens restantes em `docs/IMAGES.md`; revisão de acessibilidade e Lighthouse.
 
 ## 3. Fase 1 — Inicialização
 
@@ -80,7 +80,7 @@ Tarefas:
 - [x] Implementar seção de categorias.
 - [x] Criar dados tipados das categorias.
 - [x] Implementar seção Sobre.
-- [ ] Integrar imagens e materiais da marca. (parcial: ver registro abaixo)
+- [x] Integrar imagens e materiais da marca. (fotos das 16 categorias integradas; fotos da loja seguem provisórias, ver `docs/IMAGES.md`)
 - [x] Implementar navegação por âncoras.
 
 Critério de conclusão:
@@ -151,11 +151,11 @@ Preparar o site para publicação.
 
 Tarefas:
 
-- [ ] Configurar metadata.
-- [ ] Configurar Open Graph.
+- [x] Configurar metadata.
+- [x] Configurar Open Graph. (imagem `og-image.jpg` pendente em `docs/IMAGES.md`)
 - [ ] Criar favicon.
-- [ ] Configurar sitemap.
-- [ ] Configurar robots.txt.
+- [x] Configurar sitemap.
+- [x] Configurar robots.txt.
 - [ ] Otimizar imagens.
 - [ ] Revisar acessibilidade.
 - [ ] Revisar responsividade.
@@ -234,3 +234,10 @@ Nenhuma dessas funcionalidades pertence à versão inicial.
 - Atualizar o status das tarefas conforme forem concluídas.
 - Registrar decisões arquiteturais relevantes.
 - Manter a documentação sincronizada com o código.
+
+## 11. Registro de decisões (08–09/12/2026)
+
+- Telefone, WhatsApp e URL do site vêm de variáveis de ambiente (`NEXT_PUBLIC_PHONE`, `NEXT_PUBLIC_WHATSAPP_NUMBER`, `NEXT_PUBLIC_SITE_URL`), lidas em `src/lib/site-config.ts`. O build falha se faltarem. Os valores são preenchidos na publicação.
+- Textos sugeridos aprovados: mensagem de WhatsApp com categoria, aviso de privacidade do formulário e mensagem de erro de servidor. A empresa pode alterá-los depois.
+- Categorias com fotos reais (stock), sem ícones de reserva.
+- SEO: metadata, Open Graph, canonical, `robots.ts`, `sitemap.ts` e JSON-LD (`LocalBusiness`) só com nome, site, logo e telefones. Endereço, horário e redes sociais entram quando confirmados.

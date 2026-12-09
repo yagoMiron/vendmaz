@@ -104,7 +104,7 @@ Cards da seção Produtos (`src/components/sections/categories.tsx`). Enquanto a
   - deixar cerca de 10% de margem em volta do produto principal, porque o card pode recortar levemente as bordas;
   - sem textos;
   - sem marcas de terceiros legíveis em destaque (rótulos podem ser desfocados ou cortados).
-- **Ativação no código:** depois de adicionar o arquivo, preencher o campo `image` da categoria em `src/data/categories.ts`. Exemplo:
+- **Ativação no código:** as 16 imagens já estão ativas em `src/data/categories.ts`. Para trocar uma foto, substitua o arquivo mantendo o nome. Exemplo:
 
   ```ts
   image: {
