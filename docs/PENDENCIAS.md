@@ -19,8 +19,8 @@ Marque `[x]` quando concluir. Itens com **Bloqueia** impedem a publicação ou u
 
 ## 2. Imagens (detalhes em `docs/IMAGES.md`)
 
-- [ ] `public/images/hero/hero-1.jpg`, `hero-2.jpg`, `hero-3.jpg`: fotos stock do carrossel do Hero (hoje são cópias provisórias).
-- [ ] `public/images/sections/about.jpg`: foto stock da seção Sobre (hoje provisória).
+- [x] Fotos do carrossel do Hero (`hero-1.jpg` a `hero-3.jpg`): definitivas desde 10/12/2026.
+- [x] `public/images/sections/about.jpg`: foto stock da seção Sobre, definitiva desde 10/12/2026.
 - [ ] `public/images/brand/og-image.jpg`: imagem de compartilhamento, 1200 × 630 px (o logo + fundo azul-marinho).
 - [ ] Logos dos fornecedores em `public/images/partners/` (depende da lista do dono).
 - [ ] Opcionais: logos em SVG, `src/app/icon.svg` e `src/app/apple-icon.png`.

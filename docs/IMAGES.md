@@ -53,8 +53,8 @@ Seção de abertura da página (`src/components/sections/hero.tsx`). Desde 09/12
 
 Decisão de 09/12/2026: as fotos da loja antiga **não** serão usadas, e a empresa atende somente CNPJ. Usar fotografias de banco de imagens (stock). Hoje o arquivo é uma cópia provisória de uma foto de categoria.
 
-- [ ] `public/images/hero/hero-1.jpg`
-  - **Situação:** provisória (slide 1 de 3). Substituir pelo mesmo nome de arquivo.
+- [x] `public/images/hero/hero-1.jpg`
+  - **Situação:** definitiva (slide 1 de 3), stock de uso livre, 2000 × 1375 px. Para trocar, manter o nome do arquivo.
   - **Descrição:** ambiente profissional que represente o público B2B: obra, canteiro com equipamentos, oficina ou depósito industrial organizado, com ferramentas e materiais. Sem logotipos de terceiros legíveis e sem pessoas identificáveis.
   - **Orientação:** paisagem (retangular horizontal).
   - **Proporção:** 16:11 (ou 4:3; o site recorta automaticamente).
@@ -68,8 +68,8 @@ Decisão de 09/12/2026: as fotos da loja antiga **não** serão usadas, e a empr
     - alinhar o tratamento de cor com as fotos das categorias.
   - **Origem:** _a preencher_.
 
-- [ ] `public/images/hero/hero-2.jpg`
-  - **Situação:** provisória (slide 2 de 3). Substituir pelo mesmo nome de arquivo.
+- [x] `public/images/hero/hero-2.jpg`
+  - **Situação:** definitiva (slide 2 de 3), stock de uso livre, 2000 × 1375 px. Para trocar, manter o nome do arquivo.
   - **Descrição:** ambiente profissional que represente o público B2B: obra, canteiro com equipamentos, oficina ou depósito industrial organizado, com ferramentas e materiais. Sem logotipos de terceiros legíveis e sem pessoas identificáveis.
   - **Orientação:** paisagem (retangular horizontal).
   - **Proporção:** 16:11 (ou 4:3; o site recorta automaticamente).
@@ -83,8 +83,8 @@ Decisão de 09/12/2026: as fotos da loja antiga **não** serão usadas, e a empr
     - alinhar o tratamento de cor com as fotos das categorias.
   - **Origem:** _a preencher_.
 
-- [ ] `public/images/hero/hero-3.jpg`
-  - **Situação:** provisória (slide 3 de 3). Substituir pelo mesmo nome de arquivo.
+- [x] `public/images/hero/hero-3.jpg`
+  - **Situação:** definitiva (slide 3 de 3), stock de uso livre, 2000 × 1375 px. Para trocar, manter o nome do arquivo.
   - **Descrição:** ambiente profissional que represente o público B2B: obra, canteiro com equipamentos, oficina ou depósito industrial organizado, com ferramentas e materiais. Sem logotipos de terceiros legíveis e sem pessoas identificáveis.
   - **Orientação:** paisagem (retangular horizontal).
   - **Proporção:** 16:11 (ou 4:3; o site recorta automaticamente).
@@ -102,8 +102,8 @@ Decisão de 09/12/2026: as fotos da loja antiga **não** serão usadas, e a empr
 
 Seção institucional em azul-marinho (`src/components/sections/about.tsx`).
 
-- [ ] `public/images/sections/about.jpg`
-  - **Situação:** provisória. Substituir pelo mesmo nome de arquivo.
+- [x] `public/images/sections/about.jpg`
+  - **Situação:** definitiva (galpão industrial, stock de uso livre, 2000 × 1375 px). Para trocar, manter o nome do arquivo.
   - **Descrição:** stock que transmita variedade e organização de materiais: prateleiras de ferragens e ferramentas, depósito de materiais, estoque de produtos industriais.
   - **Orientação:** paisagem.
   - **Proporção:** 16:11 (ou 4:3).
@@ -227,3 +227,13 @@ Não utilizar por enquanto (decisão de 08/12/2026). Se for aprovado no futuro:
   - **Resolução mínima:** 1000 px de altura.
   - **Fundo:** transparente (PNG), recortado.
   - **Uso previsto:** seção Sobre ou composições secundárias (DESIGN_SYSTEM §9).
+
+
+## Banco de imagens reserva
+
+Fotos stock de uso livre já otimizadas e ainda **sem uso** na página, em `public/images/banco/` (1600 px no maior lado, retrato):
+
+- `furadeira_na_bancada.jpg`: furadeira e ferramentas sobre bancada de madeira (possível fundo de seção ou categoria).
+- `trator_de_obra.jpg`: carregadeira em obra (tem marca e modelo visíveis na máquina; evitar em destaque).
+
+As originais (4000–6700 px) foram removidas do repositório para não pesar o clone; continuam nas fontes (Pexels/Unsplash/Freepik).

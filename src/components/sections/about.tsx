@@ -23,10 +23,10 @@ const About = () => (
       className="absolute right-8 -bottom-6 hidden h-auto w-80 lg:block"
     />
     <div className="container-site relative grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
-      {/* Foto provisória (stock). Substituir conforme docs/IMAGES.md. */}
+      {/* Foto stock. Ver docs/IMAGES.md. */}
       <SlantedImage
         src="/images/sections/about.jpg"
-        alt="Perfis e vigas de aço empilhados em um pátio de armazenamento"
+        alt="Galpão industrial com estruturas metálicas e luminárias suspensas"
         sizes="(min-width: 1264px) 560px, (min-width: 1024px) 45vw, 100vw"
         slant="right"
         className="reveal mr-3 sm:mr-4 lg:col-span-6"
