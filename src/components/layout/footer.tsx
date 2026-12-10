@@ -1,5 +1,6 @@
 import { MapPin, Phone } from "lucide-react";
 import type { ReactNode } from "react";
+import Pattern from "@/components/ui/pattern";
 import Logo from "@/components/ui/logo";
 import ButtonLink from "@/components/ui/button-link";
 import WhatsAppIcon from "@/components/icons/whatsapp-icon";
@@ -51,8 +52,9 @@ const FOOTER_HEADING_CLASSES =
   "font-display text-xl font-semibold tracking-wide text-white";
 
 const Footer = () => (
-  <footer className="border-t-4 border-brand-orange bg-brand-navy text-white/75">
-    <div className="container-site grid gap-12 py-14 md:grid-cols-2 lg:grid-cols-12 lg:gap-8 lg:py-18">
+  <footer className="relative overflow-hidden border-t-4 border-brand-orange bg-brand-navy-deep text-white/75">
+    <Pattern tone="dark" fade="top" className="opacity-60" />
+    <div className="container-site relative grid gap-12 py-14 md:grid-cols-2 lg:grid-cols-12 lg:gap-8 lg:py-18">
       <div className="md:col-span-2 lg:col-span-5">
         <Logo tone="light" className="h-11" />
         <p className="mt-6 max-w-sm text-[0.9375rem] leading-relaxed">

@@ -74,8 +74,10 @@ const Contact = () => (
       <ul className="mt-10 grid gap-px overflow-hidden rounded-card border border-border bg-border sm:grid-cols-2 lg:mt-12 lg:grid-cols-3">
         {channels.map((channel) => (
           <li key={channel.label} className="flex flex-col bg-white p-6 lg:p-7">
-            <span className="flex items-center gap-2.5 text-sm font-semibold text-muted">
-              <span className="text-brand-orange">{channel.icon}</span>
+            <span className="flex items-center gap-3 text-sm font-semibold text-muted">
+              <span className="flex size-10 items-center justify-center rounded-control bg-brand-navy text-brand-orange">
+                {channel.icon}
+              </span>
               {channel.label}
             </span>
             <p className="mt-3 font-display text-[1.875rem] leading-none font-bold text-brand-navy">

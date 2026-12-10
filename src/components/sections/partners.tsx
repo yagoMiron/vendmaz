@@ -13,7 +13,7 @@ const Partners = () => {
     <section
       id={SECTION_IDS.partners}
       aria-labelledby="partners-title"
-      className="section-y border-y border-border bg-surface"
+      className="section-y bg-surface"
     >
       <div className="container-site">
         <SectionHeading id="partners-title" title="Nossos parceiros" />
@@ -34,7 +34,7 @@ const Partners = () => {
             return (
               <li
                 key={partner.name}
-                className="w-[calc(50%-0.375rem)] overflow-hidden rounded-card border border-border bg-white sm:w-[calc(33.333%-0.5rem)] lg:w-[calc(20%-0.8rem)]"
+                className="reveal w-[calc(50%-0.375rem)] overflow-hidden rounded-card border border-border bg-white sm:w-[calc(33.333%-0.5rem)] lg:w-[calc(20%-0.8rem)]"
               >
                 {partner.url ? (
                   <a

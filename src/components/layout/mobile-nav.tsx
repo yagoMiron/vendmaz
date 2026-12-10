@@ -78,7 +78,7 @@ const MobileNav = () => {
         aria-controls={MENU_ID}
         aria-label={isOpen ? "Fechar menu" : "Abrir menu"}
         onClick={() => setIsOpen((current) => !current)}
-        className="inline-flex size-11 items-center justify-center rounded-control text-brand-navy transition-colors hover:bg-surface"
+        className="inline-flex size-11 items-center justify-center rounded-control text-white transition-colors hover:bg-white/10"
       >
         {isOpen ? (
           <X className="size-6" aria-hidden="true" />
@@ -94,21 +94,21 @@ const MobileNav = () => {
             tabIndex={-1}
             aria-hidden="true"
             onClick={closeMenu}
-            className="absolute inset-0 size-full cursor-default bg-brand-navy/40"
+            className="absolute inset-0 size-full cursor-default bg-brand-navy-deep/60"
           />
 
           <div
             id={MENU_ID}
-            className="relative max-h-full overflow-y-auto border-t border-border bg-white shadow-[0_12px_24px_-12px_rgb(16_31_70/0.35)] motion-safe:animate-menu-in"
+            className="relative max-h-full overflow-y-auto border-t border-white/10 bg-brand-navy shadow-[0_16px_28px_-12px_rgb(11_22_51/0.6)] motion-safe:animate-menu-in"
           >
             <nav aria-label="Navegação principal" className="container-site">
-              <ul className="divide-y divide-border">
+              <ul className="divide-y divide-white/10">
                 {mainNavigation.map((item) => (
                   <li key={item.href}>
                     <a
                       href={item.href}
                       onClick={handleAnchorClick}
-                      className="flex min-h-14 items-center font-display text-[1.625rem] font-semibold text-brand-navy transition-colors hover:text-brand-orange-hover"
+                      className="flex min-h-14 items-center font-display text-[1.625rem] font-semibold text-white transition-colors hover:text-brand-orange"
                     >
                       {item.label}
                     </a>
@@ -117,7 +117,7 @@ const MobileNav = () => {
               </ul>
             </nav>
 
-            <div className="container-site flex flex-col gap-3 border-t border-border bg-surface py-5">
+            <div className="container-site flex flex-col gap-3 border-t border-white/10 bg-brand-navy-deep py-5">
               <ButtonLink
                 href={quoteCta.href}
                 size="lg"

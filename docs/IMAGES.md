@@ -49,12 +49,42 @@ Arquivos oficiais já existentes em `public/images/brand/`. Detalhes de uso em `
 
 ## 4. Hero
 
-Seção de abertura da página (`src/components/sections/hero.tsx`).
+Seção de abertura da página (`src/components/sections/hero.tsx`). Desde 09/12/2026 o Hero é um **carrossel de 3 imagens** (`hero-1.jpg` a `hero-3.jpg`), configurado em `src/data/hero-slides.ts`. Para trocar a quantidade de slides, editar esse arquivo.
 
 Decisão de 09/12/2026: as fotos da loja antiga **não** serão usadas, e a empresa atende somente CNPJ. Usar fotografias de banco de imagens (stock). Hoje o arquivo é uma cópia provisória de uma foto de categoria.
 
-- [ ] `public/images/hero/hero.jpg`
-  - **Situação:** provisória. Substituir pelo mesmo nome de arquivo.
+- [ ] `public/images/hero/hero-1.jpg`
+  - **Situação:** provisória (slide 1 de 3). Substituir pelo mesmo nome de arquivo.
+  - **Descrição:** ambiente profissional que represente o público B2B: obra, canteiro com equipamentos, oficina ou depósito industrial organizado, com ferramentas e materiais. Sem logotipos de terceiros legíveis e sem pessoas identificáveis.
+  - **Orientação:** paisagem (retangular horizontal).
+  - **Proporção:** 16:11 (ou 4:3; o site recorta automaticamente).
+  - **Resolução mínima:** 1600 × 1100 px.
+  - **Resolução recomendada:** 2000 × 1375 px.
+  - **Fundo:** foto completa, sem transparência.
+  - **Edição:**
+    - o canto **superior esquerdo** recebe um corte diagonal que remove cerca de 14% da largura no topo, chegando a zero na base;
+    - não posicionar elementos importantes nessa área;
+    - deixar o assunto principal no centro ou à direita;
+    - alinhar o tratamento de cor com as fotos das categorias.
+  - **Origem:** _a preencher_.
+
+- [ ] `public/images/hero/hero-2.jpg`
+  - **Situação:** provisória (slide 2 de 3). Substituir pelo mesmo nome de arquivo.
+  - **Descrição:** ambiente profissional que represente o público B2B: obra, canteiro com equipamentos, oficina ou depósito industrial organizado, com ferramentas e materiais. Sem logotipos de terceiros legíveis e sem pessoas identificáveis.
+  - **Orientação:** paisagem (retangular horizontal).
+  - **Proporção:** 16:11 (ou 4:3; o site recorta automaticamente).
+  - **Resolução mínima:** 1600 × 1100 px.
+  - **Resolução recomendada:** 2000 × 1375 px.
+  - **Fundo:** foto completa, sem transparência.
+  - **Edição:**
+    - o canto **superior esquerdo** recebe um corte diagonal que remove cerca de 14% da largura no topo, chegando a zero na base;
+    - não posicionar elementos importantes nessa área;
+    - deixar o assunto principal no centro ou à direita;
+    - alinhar o tratamento de cor com as fotos das categorias.
+  - **Origem:** _a preencher_.
+
+- [ ] `public/images/hero/hero-3.jpg`
+  - **Situação:** provisória (slide 3 de 3). Substituir pelo mesmo nome de arquivo.
   - **Descrição:** ambiente profissional que represente o público B2B: obra, canteiro com equipamentos, oficina ou depósito industrial organizado, com ferramentas e materiais. Sem logotipos de terceiros legíveis e sem pessoas identificáveis.
   - **Orientação:** paisagem (retangular horizontal).
   - **Proporção:** 16:11 (ou 4:3; o site recorta automaticamente).

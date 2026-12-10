@@ -1,4 +1,6 @@
+import BrandMark from "@/components/ui/brand-mark";
 import ButtonLink from "@/components/ui/button-link";
+import Pattern from "@/components/ui/pattern";
 import SectionHeading from "@/components/ui/section-heading";
 import SlantedImage from "@/components/ui/slanted-image";
 import WhatsAppIcon from "@/components/icons/whatsapp-icon";
@@ -13,18 +15,21 @@ const About = () => (
   <section
     id={SECTION_IDS.about}
     aria-labelledby="about-title"
-    className="section-y overflow-hidden bg-brand-navy"
+    className="section-y relative overflow-hidden bg-brand-navy"
   >
-    <div className="container-site grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+    <Pattern tone="dark" fade="left" />
+    <BrandMark
+      animated={false}
+      className="absolute right-8 -bottom-6 hidden h-auto w-80 lg:block"
+    />
+    <div className="container-site relative grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
       {/* Foto provisória (stock). Substituir conforme docs/IMAGES.md. */}
       <SlantedImage
         src="/images/sections/about.jpg"
         alt="Perfis e vigas de aço empilhados em um pátio de armazenamento"
-        width={1200}
-        height={900}
         sizes="(min-width: 1264px) 560px, (min-width: 1024px) 45vw, 100vw"
         slant="right"
-        className="mr-3 sm:mr-4 lg:col-span-6"
+        className="reveal mr-3 sm:mr-4 lg:col-span-6"
       />
 
       <div className="lg:col-span-6">

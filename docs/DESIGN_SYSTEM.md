@@ -233,10 +233,10 @@ Evitar sombras muito fortes.
 
 O header deverá ser limpo e profissional.
 
-Preferência:
+Decisão de 09/12/2026 (substitui a preferência anterior de fundo branco): o header usa **azul-marinho** para dar mais contraste e identidade ao topo.
 
-- Fundo branco.
-- Logotipo à esquerda.
+- Fundo azul-marinho (`#101F46`), borda inferior `white/10`.
+- Logotipo com M branco (`logo-footer.png`) à esquerda.
 - Navegação horizontal.
 - Botão de orçamento em destaque.
 
@@ -457,3 +457,31 @@ Uma versão SVG poderá ser considerada futuramente.
 - Utilizar a versão adequada ao contraste do fundo.
 - Preferir os arquivos oficiais em vez de recriar o logotipo com texto ou CSS.
 - Não utilizar o logo quadrado como substituto automático das versões horizontais.
+
+
+## 9. Padrão visual, movimento e carrossel (09/12/2026)
+
+### 9.1. Padrão "V"
+
+- Linhas sólidas em ziguezague (chevron, lembra o V da marca) feitas só com CSS (SVG inline em data-URI), utilitários `pattern-v-dark` e `pattern-v-light`.
+- Componente `src/components/ui/pattern.tsx`, com esmaecimento por máscara nas bordas.
+- Usado no Hero, Categorias (claro), Sobre, Orçamento (caixa de atendimento) e Rodapé. Opacidade baixa: o padrão é textura, não deve competir com o texto.
+- Emblema V + M (`ui/brand-mark.tsx`), desenhado em SVG, aparece no canto da seção Sobre.
+
+### 9.2. Alternância de fundos
+
+Hero e Sobre em azul-marinho; Benefícios, Orçamento e Parceiros em cinza claro (`surface`) com cards brancos; Categorias e Contato em branco; Rodapé em azul-marinho profundo (`#0B1633`). Evitar duas seções brancas coladas.
+
+### 9.3. Carrossel do Hero
+
+- Mantém a moldura recortada (`ui/slanted-frame.tsx`) com a camada laranja deslocada.
+- Troca automática a cada 6 s com transição suave; pausa ao passar o mouse ou focar.
+- Controles: setas anterior/próxima e abas com barra de progresso. Slides inativos ficam `aria-hidden` e `inert`.
+- Com `prefers-reduced-motion`, não há troca automática.
+
+### 9.4. Animações
+
+- Entrada escalonada do texto do Hero (`animate-rise`).
+- Revelação ao rolar nos cards (`reveal`, `animation-timeline: view()`, só onde há suporte).
+- Barra laranja inclinada no título das seções e hover discreto nos cards.
+- Todo movimento é desativado com `prefers-reduced-motion`.

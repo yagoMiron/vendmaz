@@ -1,4 +1,5 @@
 import ButtonLink from "@/components/ui/button-link";
+import Pattern from "@/components/ui/pattern";
 import SectionHeading from "@/components/ui/section-heading";
 import QuoteForm from "@/components/forms/quote-form";
 import WhatsAppIcon from "@/components/icons/whatsapp-icon";
@@ -9,7 +10,7 @@ const Quote = () => (
   <section
     id={SECTION_IDS.quote}
     aria-labelledby="quote-title"
-    className="section-y border-y border-border bg-surface"
+    className="section-y bg-surface"
   >
     <div className="container-site grid gap-10 lg:grid-cols-12 lg:gap-12">
       <div className="lg:col-span-5">
@@ -19,11 +20,12 @@ const Quote = () => (
           description="Entre em contato com nossa equipe comercial. Escolha a melhor forma de atendimento e solicite seu orçamento."
         />
 
-        <div className="mt-8 rounded-card bg-brand-navy p-6 text-white/75 sm:p-7 lg:mt-10">
-          <h3 className="text-card font-semibold text-white">
+        <div className="relative mt-8 overflow-hidden rounded-card bg-brand-navy p-6 text-white/75 sm:p-7 lg:mt-10">
+          <Pattern tone="dark" fade="right" />
+          <h3 className="relative text-card font-semibold text-white">
             Prefere atendimento direto?
           </h3>
-          <p className="mt-2 text-[0.9375rem] leading-relaxed">
+          <p className="relative mt-2 text-[0.9375rem] leading-relaxed">
             Converse com um vendedor pelo WhatsApp e tire suas dúvidas sobre
             nossos produtos.
           </p>
@@ -32,14 +34,14 @@ const Quote = () => (
             variant="whatsapp"
             external
             icon={<WhatsAppIcon className="size-5" />}
-            className="mt-6"
+            className="relative mt-6"
           >
             Falar pelo WhatsApp
           </ButtonLink>
         </div>
       </div>
 
-      <div className="rounded-card border border-border bg-white p-5 sm:p-8 lg:col-span-7">
+      <div className="rounded-card border border-border bg-white p-5 shadow-[0_18px_40px_-26px_rgb(16_31_70/0.45)] sm:p-8 lg:col-span-7">
         <h3 className="text-[1.625rem] leading-tight font-semibold">
           Solicite um orçamento.
         </h3>

@@ -10,7 +10,11 @@ const CategoryCard = ({ category }: CategoryCardProps) => {
   const { name, slug, description, image } = category;
 
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-card border border-border bg-white transition-colors duration-200 hover:border-brand-navy">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-card border border-border bg-white transition-[border-color,box-shadow] duration-200 hover:border-brand-navy hover:shadow-[0_14px_30px_-18px_rgb(16_31_70/0.5)]">
+      <span
+        aria-hidden="true"
+        className="absolute inset-x-0 bottom-0 z-10 h-1 origin-left scale-x-0 bg-brand-orange transition-transform duration-300 group-hover:scale-x-100"
+      />
       <div className="overflow-hidden">
         <Image
           src={image.src}

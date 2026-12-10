@@ -1,3 +1,4 @@
+import Pattern from "@/components/ui/pattern";
 import CategoryCard from "@/components/ui/category-card";
 import SectionHeading from "@/components/ui/section-heading";
 import { categories } from "@/data/categories";
@@ -7,9 +8,10 @@ const Categories = () => (
   <section
     id={SECTION_IDS.products}
     aria-labelledby="categories-title"
-    className="section-y bg-white"
+    className="section-y relative overflow-hidden bg-white"
   >
-    <div className="container-site">
+    <Pattern tone="light" fade="left" className="h-72 [mask-image:linear-gradient(to_bottom_left,black,transparent_60%)]" />
+    <div className="container-site relative">
       <SectionHeading
         id="categories-title"
         title="Encontre o que você precisa."
@@ -18,7 +20,7 @@ const Categories = () => (
 
       <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:mt-12 lg:grid-cols-4 lg:gap-5">
         {categories.map((category) => (
-          <li key={category.id}>
+          <li key={category.id} className="reveal">
             <CategoryCard category={category} />
           </li>
         ))}

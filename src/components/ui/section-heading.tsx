@@ -19,6 +19,10 @@ const SectionHeading = ({
   className,
 }: SectionHeadingProps) => (
   <div className={cn("max-w-2xl", className)}>
+    <span
+      aria-hidden="true"
+      className="mb-4 block h-1 w-12 -skew-x-[24deg] bg-brand-orange"
+    />
     <h2
       id={id}
       className={cn(

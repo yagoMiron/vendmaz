@@ -10,6 +10,7 @@
   --color-brand-orange-hover: #e35f17;
   --color-brand-navy: #101f46;
   --color-brand-navy-hover: #1a2d5e;
+  --color-brand-navy-deep: #0b1633;
 
   /* Neutras */
   --color-ink: #171717;
@@ -44,6 +45,37 @@
 
   /* Movimento */
   --animate-menu-in: menu-in 180ms ease-out;
+  --animate-rise: rise 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-progress: slide-progress var(--slide-duration, 6000ms) linear forwards;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(1.25rem);
+    }
+  }
+
+  @keyframes slide-progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  @keyframes draw {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  @keyframes reveal-up {
+    from {
+      opacity: 0;
+      transform: translateY(1.75rem);
+    }
+  }
 
   @keyframes menu-in {
     from {
@@ -77,6 +109,41 @@
   max-width: calc(var(--container-site) + var(--gutter) * 2);
   margin-inline: auto;
   padding-inline: var(--gutter);
+}
+
+/*
+ * Padrão da marca: chevrons em "V" (linhas sólidas), inspirados nos traços
+ * do logotipo. Use dentro de um elemento absoluto com `aria-hidden`.
+ */
+@utility pattern-v-dark {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='64' viewBox='0 0 56 64' fill='none'%3E%3Cpath d='M0 8 28 40 56 8' stroke='%23f36b21' stroke-opacity='.22' stroke-width='3'/%3E%3Cpath d='M0 36 28 68 56 36' stroke='%23ffffff' stroke-opacity='.07' stroke-width='3'/%3E%3C/svg%3E");
+  background-size: 56px 64px;
+}
+
+@utility pattern-v-light {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='64' viewBox='0 0 56 64' fill='none'%3E%3Cpath d='M0 8 28 40 56 8' stroke='%23f36b21' stroke-opacity='.22' stroke-width='3'/%3E%3Cpath d='M0 36 28 68 56 36' stroke='%23101f46' stroke-opacity='.07' stroke-width='3'/%3E%3C/svg%3E");
+  background-size: 56px 64px;
+}
+
+/* Revela o elemento ao entrar na tela. CSS puro; sem suporte, aparece normalmente. */
+@utility reveal {
+  @supports (animation-timeline: view()) {
+    animation: reveal-up linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 35%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+/* Traço desenhado ao carregar (SVG com pathLength="1"). */
+@utility draw-in {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 1800ms cubic-bezier(0.5, 0, 0.2, 1) forwards;
+  animation-delay: var(--draw-delay, 0ms);
 }
 
 /* Espaçamento vertical padrão das seções: 48px (mobile) → 104px (desktop) */

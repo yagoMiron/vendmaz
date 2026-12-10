@@ -41,19 +41,24 @@ const benefits: Benefit[] = [
 const Benefits = () => (
   <section
     aria-labelledby="benefits-title"
-    className="section-y border-y border-border bg-surface"
+    className="section-y relative bg-surface"
   >
     <div className="container-site">
       <SectionHeading id="benefits-title" title="Por que escolher a VENDMAZ?" />
 
-      <ul className="mt-10 grid gap-px overflow-hidden rounded-card border border-border bg-border sm:grid-cols-2 lg:mt-12 lg:grid-cols-4">
+      <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:mt-12 lg:grid-cols-4 lg:gap-5">
         {benefits.map(({ title, description, icon: Icon }) => (
-          <li key={title} className="bg-white p-6 lg:p-7">
-            <Icon
-              className="size-7 text-brand-orange"
-              strokeWidth={1.75}
+          <li
+            key={title}
+            className="reveal group relative overflow-hidden rounded-card border border-border bg-white p-6 transition-shadow duration-200 hover:shadow-[0_12px_28px_-16px_rgb(16_31_70/0.4)] lg:p-7"
+          >
+            <span
               aria-hidden="true"
+              className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-brand-orange transition-transform duration-300 group-hover:scale-x-100"
             />
+            <span className="flex size-12 items-center justify-center rounded-control bg-brand-navy text-brand-orange">
+              <Icon className="size-6" strokeWidth={1.75} aria-hidden="true" />
+            </span>
             <h3 className="mt-5 text-card font-semibold">{title}</h3>
             <p className="mt-2 text-[0.9375rem] leading-relaxed text-muted">
               {description}

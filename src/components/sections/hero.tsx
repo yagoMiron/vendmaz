@@ -1,31 +1,45 @@
+import type { CSSProperties } from "react";
 import { Phone } from "lucide-react";
 import ButtonLink from "@/components/ui/button-link";
-import SlantedImage from "@/components/ui/slanted-image";
+import Pattern from "@/components/ui/pattern";
 import WhatsAppIcon from "@/components/icons/whatsapp-icon";
+import HeroSlider from "@/components/sections/hero-slider";
 import { company } from "@/data/company";
+import { heroSlides } from "@/data/hero-slides";
 import { SECTION_IDS } from "@/data/navigation";
 import { buildWhatsAppUrl, WHATSAPP_MESSAGES } from "@/lib/whatsapp";
+
+/** Atraso da animação de entrada, para a sequência título → texto → botões. */
+const enterDelay = (ms: number): CSSProperties => ({ animationDelay: `${ms}ms` });
 
 const Hero = () => (
   <section
     id={SECTION_IDS.home}
     aria-labelledby="hero-title"
-    className="overflow-hidden bg-white"
+    className="relative overflow-hidden bg-brand-navy"
   >
-    <div className="container-site grid items-center gap-12 py-12 sm:py-16 lg:grid-cols-12 lg:gap-10 lg:py-24">
+    <Pattern tone="dark" fade="right" />
+
+    <div className="container-site relative grid items-center gap-12 pt-12 pb-24 sm:pt-16 sm:pb-28 lg:grid-cols-12 lg:gap-10 lg:pt-20 lg:pb-32">
       <div className="lg:col-span-6">
         <h1
           id="hero-title"
-          className="max-w-[16ch] text-hero font-bold text-brand-navy"
+          className="max-w-[16ch] animate-rise text-hero font-bold text-white"
         >
           Tudo o que você precisa para construir, equipar e produzir.
         </h1>
-        <p className="mt-6 max-w-xl text-lg leading-relaxed text-text/80">
+        <p
+          className="mt-6 max-w-xl animate-rise text-lg leading-relaxed text-white/75"
+          style={enterDelay(150)}
+        >
           Encontre ferramentas, materiais de construção, equipamentos e
           suprimentos para diferentes necessidades.
         </p>
 
-        <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+        <div
+          className="mt-9 flex animate-rise flex-col gap-3 sm:flex-row"
+          style={enterDelay(300)}
+        >
           <ButtonLink href={`#${SECTION_IDS.products}`} size="lg">
             Conheça nossos produtos
           </ButtonLink>
@@ -42,29 +56,30 @@ const Hero = () => (
 
         <a
           href={company.phone.href}
-          className="mt-7 inline-flex items-center gap-2 text-[0.9375rem] text-text/80 transition-colors hover:text-brand-navy"
+          className="mt-7 inline-flex animate-rise items-center gap-2 text-[0.9375rem] text-white/75 transition-colors hover:text-white"
+          style={enterDelay(420)}
         >
           <Phone className="size-4 text-brand-orange" aria-hidden="true" />
           <span>
             Ou ligue:{" "}
-            <span className="font-semibold text-brand-navy">
+            <span className="font-semibold text-white">
               {company.phone.display}
             </span>
           </span>
         </a>
       </div>
 
-      {/* Foto provisória (stock). Substituir conforme docs/IMAGES.md. */}
-      <SlantedImage
-        src="/images/hero/hero.jpg"
-        alt="Bancada de oficina com ferramentas e equipamentos organizados"
-        width={1200}
-        height={900}
-        sizes="(min-width: 1264px) 600px, (min-width: 1024px) 48vw, 100vw"
-        preload
-        className="ml-3 sm:ml-4 lg:col-span-6 lg:ml-6"
+      <HeroSlider
+        slides={heroSlides}
+        className="ml-3 animate-rise sm:ml-4 lg:col-span-6 lg:ml-6"
       />
     </div>
+
+    {/* Base diagonal: ecoa o recorte das fotos e funde com a seção seguinte (cinza-claro). */}
+    <div
+      aria-hidden="true"
+      className="absolute inset-x-0 bottom-0 h-10 bg-surface [clip-path:polygon(0_100%,100%_0,100%_100%)] sm:h-16"
+    />
   </section>
 );
 

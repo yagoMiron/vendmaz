@@ -19,7 +19,7 @@ Marque `[x]` quando concluir. Itens com **Bloqueia** impedem a publicação ou u
 
 ## 2. Imagens (detalhes em `docs/IMAGES.md`)
 
-- [ ] `public/images/hero/hero.jpg`: foto stock do Hero (hoje há uma cópia provisória).
+- [ ] `public/images/hero/hero-1.jpg`, `hero-2.jpg`, `hero-3.jpg`: fotos stock do carrossel do Hero (hoje são cópias provisórias).
 - [ ] `public/images/sections/about.jpg`: foto stock da seção Sobre (hoje provisória).
 - [ ] `public/images/brand/og-image.jpg`: imagem de compartilhamento, 1200 × 630 px (o logo + fundo azul-marinho).
 - [ ] Logos dos fornecedores em `public/images/partners/` (depende da lista do dono).
