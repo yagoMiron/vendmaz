@@ -1,6 +1,7 @@
 import ButtonLink from "@/components/ui/button-link";
 import Pattern from "@/components/ui/pattern";
 import SectionHeading from "@/components/ui/section-heading";
+import VmWatermark from "@/components/ui/vm-watermark";
 import QuoteForm from "@/components/forms/quote-form";
 import WhatsAppIcon from "@/components/icons/whatsapp-icon";
 import { SECTION_IDS } from "@/data/navigation";
@@ -22,6 +23,7 @@ const Quote = () => (
 
         <div className="relative mt-8 overflow-hidden rounded-card bg-brand-navy p-6 text-white/75 sm:p-7 lg:mt-10">
           <Pattern tone="dark" fade="right" />
+          <VmWatermark className="-right-6 -bottom-4 w-56" />
           <h3 className="relative text-card font-semibold text-white">
             Prefere atendimento direto?
           </h3>

@@ -1,8 +1,8 @@
-import BrandMark from "@/components/ui/brand-mark";
 import ButtonLink from "@/components/ui/button-link";
 import Pattern from "@/components/ui/pattern";
 import SectionHeading from "@/components/ui/section-heading";
 import SlantedImage from "@/components/ui/slanted-image";
+import VmWatermark from "@/components/ui/vm-watermark";
 import WhatsAppIcon from "@/components/icons/whatsapp-icon";
 import { SECTION_IDS } from "@/data/navigation";
 import { buildWhatsAppUrl, WHATSAPP_MESSAGES } from "@/lib/whatsapp";
@@ -18,10 +18,7 @@ const About = () => (
     className="section-y relative overflow-hidden bg-brand-navy"
   >
     <Pattern tone="dark" fade="left" />
-    <BrandMark
-      animated={false}
-      className="absolute right-8 -bottom-6 hidden h-auto w-80 lg:block"
-    />
+    <VmWatermark className="-right-16 -bottom-10 hidden w-[34rem] lg:block" />
     <div className="container-site relative grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
       {/* Foto stock. Ver docs/IMAGES.md. */}
       <SlantedImage

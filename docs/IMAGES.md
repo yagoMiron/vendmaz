@@ -34,18 +34,18 @@ Valem para todas as imagens, salvo indicação diferente no item.
 
 Arquivos oficiais já existentes em `public/images/brand/`. Detalhes de uso em `DESIGN_SYSTEM.md` §15.
 
-- [x] `public/images/brand/logo-header.png`: logotipo horizontal com o "M" preto, para fundos claros. 528 × 108 px, PNG transparente.
-- [x] `public/images/brand/logo-footer.png`: logotipo horizontal com o "M" branco, para fundos escuros. 528 × 108 px, PNG transparente.
+- [x] `public/images/brand/logo-nome.svg`: monograma VM laranja e preto com "VENDMAZ" abaixo, para fundos claros. Vetor (SVG).
+- [x] `public/images/brand/logo-branco.svg`: o mesmo, todo branco, para fundos escuros. É o logotipo usado no header e no rodapé.
+- [x] `public/images/brand/vm.svg`: apenas o monograma VM, laranja e preto.
+- [x] `public/images/brand/vm-branco.svg`: apenas o VM branco. Usado como marca d'água de baixa opacidade (`ui/vm-watermark.tsx`).
+- [x] `public/images/brand/vm-preto.svg`: apenas o VM preto (sem uso na página por enquanto).
+- [x] `public/images/brand/logo-header.png`: logotipo horizontal com o "M" preto, 528 × 108 px. Só é usado nos dados estruturados (JSON-LD) para o Google.
 - [x] `public/images/brand/logo-square.png`: versão quadrada. 250 × 250 px, PNG transparente.
 - [x] `src/app/favicon.ico`: favicon atual (48 × 48 px).
 
 ### Melhorias desejáveis (opcionais)
 
-- [ ] `public/images/brand/logo-header.svg` e `logo-footer.svg`
-  - **Descrição:** os mesmos logotipos em vetor (SVG).
-  - **Motivo:** o PNG atual tem 108 px de altura e fica no limite de nitidez em telas Retina. O SVG fica nítido em qualquer tamanho.
-  - **Requisitos:** fundo transparente, cores originais, sem margens extras ao redor.
-  - **Observação:** ao adicionar, avisar no desenvolvimento para atualizar `src/components/ui/logo.tsx`.
+- [x] Versões SVG dos logotipos: entregues em 11/12/2026 (ver acima).
 
 ## 4. Hero
 
