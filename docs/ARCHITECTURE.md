@@ -334,8 +334,12 @@ Estrutura:
 public/
 └── images/
     ├── brand/
-    │   ├── logo-header.png
-    │   ├── logo-footer.png
+    │   ├── logo-nome.svg
+    │   ├── logo-branco.svg
+    │   ├── vm.svg
+    │   ├── vm-branco.svg
+    │   ├── vm-preto.svg
+    │   ├── logo-header.png   (JSON-LD)
     │   └── logo-square.png
     │
     ├── hero/

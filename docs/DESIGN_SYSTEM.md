@@ -399,16 +399,15 @@ Utilização:
 
 Arquivo:
 
-`logo-footer.png`
+`logo-branco.svg` (substitui o antigo `logo-footer.png`)
 
 Caminho público:
 
-`/images/brand/logo-footer.png`
+`/images/brand/logo-branco.svg`
 
 Características:
 
-- Logotipo horizontal.
-- Versão com o M branco.
+- Monograma VM com "VENDMAZ" abaixo, todo branco.
 - Destinado principalmente a fundos escuros.
 
 Utilização:
