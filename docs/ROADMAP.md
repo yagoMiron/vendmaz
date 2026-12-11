@@ -246,3 +246,4 @@ Nenhuma dessas funcionalidades pertence à versão inicial.
 - 09/12/2026: endereço e link do mapa opcionais por variável de ambiente; seção "Nossos parceiros" criada (oculta até haver fornecedores).
 - 09/12/2026: revisão visual (pedido do dono do projeto): header e seções-chave em azul-marinho, padrão V em CSS, emblema V+M, carrossel no Hero mantendo a moldura recortada, animações discretas. Header deixa de ser branco (desvio consciente de DESIGN_SYSTEM 8.3, agora atualizado).
 - 11/12/2026: logotipos em SVG aplicados (header, rodapé); marca d'água VM substitui o emblema desenhado; arquivos de marca renomeados para minúsculas.
+- 11/12/2026 (ajuste): header e rodapé voltam aos PNGs horizontais com "Comércio e Representações"; marcas d'água VM com margem das bordas.

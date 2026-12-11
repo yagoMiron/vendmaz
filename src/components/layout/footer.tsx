@@ -55,10 +55,10 @@ const FOOTER_HEADING_CLASSES =
 const Footer = () => (
   <footer className="relative overflow-hidden border-t-4 border-brand-orange bg-brand-navy-deep text-white/75">
     <Pattern tone="dark" fade="top" className="opacity-60" />
-    <VmWatermark className="-right-14 -bottom-10 hidden w-[24rem] lg:block" />
+    <VmWatermark className="right-8 bottom-8 hidden w-64 lg:block" />
     <div className="container-site relative grid gap-12 py-14 md:grid-cols-2 lg:grid-cols-12 lg:gap-8 lg:py-18">
       <div className="md:col-span-2 lg:col-span-5">
-        <Logo tone="light" className="h-16" />
+        <Logo tone="light" className="h-11" />
         <p className="mt-6 max-w-sm text-[0.9375rem] leading-relaxed">
           {company.shortDescription}
         </p>

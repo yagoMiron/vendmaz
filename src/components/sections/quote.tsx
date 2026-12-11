@@ -23,7 +23,7 @@ const Quote = () => (
 
         <div className="relative mt-8 overflow-hidden rounded-card bg-brand-navy p-6 text-white/75 sm:p-7 lg:mt-10">
           <Pattern tone="dark" fade="right" />
-          <VmWatermark className="-right-6 -bottom-4 w-56" />
+          <VmWatermark className="right-5 bottom-5 w-28 sm:w-36" />
           <h3 className="relative text-card font-semibold text-white">
             Prefere atendimento direto?
           </h3>

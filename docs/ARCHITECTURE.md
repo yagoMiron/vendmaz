@@ -339,7 +339,8 @@ public/
     │   ├── vm.svg
     │   ├── vm-branco.svg
     │   ├── vm-preto.svg
-    │   ├── logo-header.png   (JSON-LD)
+    │   ├── logo-header.png
+    │   ├── logo-footer.png
     │   └── logo-square.png
     │
     ├── hero/

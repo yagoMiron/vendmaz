@@ -35,11 +35,12 @@ Valem para todas as imagens, salvo indicação diferente no item.
 Arquivos oficiais já existentes em `public/images/brand/`. Detalhes de uso em `DESIGN_SYSTEM.md` §15.
 
 - [x] `public/images/brand/logo-nome.svg`: monograma VM laranja e preto com "VENDMAZ" abaixo, para fundos claros. Vetor (SVG).
-- [x] `public/images/brand/logo-branco.svg`: o mesmo, todo branco, para fundos escuros. É o logotipo usado no header e no rodapé.
+- [x] `public/images/brand/logo-branco.svg`: o mesmo, todo branco, para fundos escuros (sem uso na página por enquanto).
 - [x] `public/images/brand/vm.svg`: apenas o monograma VM, laranja e preto.
 - [x] `public/images/brand/vm-branco.svg`: apenas o VM branco. Usado como marca d'água de baixa opacidade (`ui/vm-watermark.tsx`).
 - [x] `public/images/brand/vm-preto.svg`: apenas o VM preto (sem uso na página por enquanto).
-- [x] `public/images/brand/logo-header.png`: logotipo horizontal com o "M" preto, 528 × 108 px. Só é usado nos dados estruturados (JSON-LD) para o Google.
+- [x] `public/images/brand/logo-header.png`: logotipo horizontal com "Comércio e Representações" e o "M" preto, 528 × 108 px. Usado nos dados estruturados (JSON-LD) e em fundos claros.
+- [x] `public/images/brand/logo-footer.png`: o mesmo com o "M" branco, para fundos escuros. É o logotipo do header e do rodapé (o SVG com o texto não ficou fiel ao traçar o bitmap).
 - [x] `public/images/brand/logo-square.png`: versão quadrada. 250 × 250 px, PNG transparente.
 - [x] `src/app/favicon.ico`: favicon atual (48 × 48 px).
 

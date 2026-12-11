@@ -236,7 +236,7 @@ O header deverá ser limpo e profissional.
 Decisão de 09/12/2026 (substitui a preferência anterior de fundo branco): o header usa **azul-marinho** para dar mais contraste e identidade ao topo.
 
 - Fundo azul-marinho (`#101F46`), borda inferior `white/10`.
-- Logotipo branco em SVG (`logo-branco.svg`, monograma com "VENDMAZ" abaixo) à esquerda.
+- Logotipo horizontal com M branco (`logo-footer.png`) à esquerda.
 - Navegação horizontal.
 - Botão de orçamento em destaque.
 
@@ -399,15 +399,16 @@ Utilização:
 
 Arquivo:
 
-`logo-branco.svg` (substitui o antigo `logo-footer.png`)
+`logo-footer.png`
 
 Caminho público:
 
-`/images/brand/logo-branco.svg`
+`/images/brand/logo-footer.png`
 
 Características:
 
-- Monograma VM com "VENDMAZ" abaixo, todo branco.
+- Logotipo horizontal.
+- Versão com o M branco.
 - Destinado principalmente a fundos escuros.
 
 Utilização:
@@ -485,7 +486,7 @@ Hero e Sobre em azul-marinho; Benefícios, Orçamento e Parceiros em cinza claro
 - Barra laranja inclinada no título das seções e hover discreto nos cards.
 - Todo movimento é desativado com `prefers-reduced-motion`.
 
-### 9.5. Logotipos em SVG e marca d'água (11/12/2026)
+### 9.5. Logotipos e marca d'água (11/12/2026)
 
-- Header e rodapé usam `logo-branco.svg`; `ui/logo.tsx` escolhe `logo-nome.svg` (fundos claros) ou `logo-branco.svg` (fundos escuros). O SVG tem o nome empilhado sob o monograma, por isso o texto "Comércio e Representações" não aparece mais junto ao logotipo.
-- O V + M desenhado em CSS/SVG foi removido. No lugar, `ui/vm-watermark.tsx` aplica `vm-branco.svg` com 7% de opacidade em Sobre, Orçamento (caixa de atendimento) e Rodapé.
+- Header e rodapé continuam com os PNGs horizontais (`logo-footer.png` em fundo escuro, `logo-header.png` em fundo claro), por trazerem "Comércio e Representações" e o laranja da marca. Os SVGs (`logo-nome`, `logo-branco`, `vm*`) estão em `brand/`; o texto não ficou fiel ao vetorizar.
+- O V + M desenhado em CSS foi removido. `ui/vm-watermark.tsx` aplica `vm-branco.svg` com 7% de opacidade em Sobre, Orçamento (caixa de atendimento) e Rodapé, sempre com margem das bordas para o monograma aparecer inteiro.

@@ -18,7 +18,7 @@ const About = () => (
     className="section-y relative overflow-hidden bg-brand-navy"
   >
     <Pattern tone="dark" fade="left" />
-    <VmWatermark className="-right-16 -bottom-10 hidden w-[34rem] lg:block" />
+    <VmWatermark className="right-6 bottom-6 hidden w-52 lg:block xl:right-10 xl:bottom-10 xl:w-72" />
     <div className="container-site relative grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
       {/* Foto stock. Ver docs/IMAGES.md. */}
       <SlantedImage

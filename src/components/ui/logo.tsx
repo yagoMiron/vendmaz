@@ -13,14 +13,14 @@ interface LogoProps {
 }
 
 const LOGO_SOURCES: Record<LogoTone, string> = {
-  dark: "/images/brand/logo-nome.svg",
-  light: "/images/brand/logo-branco.svg",
+  dark: "/images/brand/logo-header.png",
+  light: "/images/brand/logo-footer.png",
 };
 
-// SVG vetorial (monograma VM com "VENDMAZ" abaixo): viewBox 85,85 × 61,49.
+// Arquivo original: 528 × 108 px (horizontal, com "Comércio e Representações").
 // Proporções preservadas (DESIGN_SYSTEM §2.1).
-const LOGO_WIDTH = 172;
-const LOGO_HEIGHT = 123;
+const LOGO_WIDTH = 528;
+const LOGO_HEIGHT = 108;
 
 const Logo = ({ tone = "dark", className, preload = false }: LogoProps) => (
   <Image
